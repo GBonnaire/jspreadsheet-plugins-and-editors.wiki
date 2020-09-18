@@ -13,8 +13,8 @@ jExcel, a lightweight Vanilla JavaScript plugin, can help you create exceptional
 # List of documentations
 
 ## Premium plugins
-- [Conditional style](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/blob/master/plugins/conditional_style)
-- [Print](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/blob/master/plugins/print)
+- [Conditional style](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Conditional-Style)
+- [Print](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Print)
 
 ## Free plugins
 - [Contextmenu Shortcut](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/tree/master/plugins/contextmenu_shortcut)
