@@ -14,6 +14,9 @@ jExcel, a lightweight Vanilla JavaScript plugin, can help you create exceptional
 
 ## Premium plugins
 - [Conditional style](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Conditional-Style)
+- [Formula Editors](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Editors-formula)
+- [Formula Bar](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Formula-bar)
+- [Mobile](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Mobile)
 - [Print](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Print)
 
 ## Free plugins
