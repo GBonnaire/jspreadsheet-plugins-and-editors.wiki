@@ -1,5 +1,7 @@
 # JExcel Plugin : Print
 
+You can buy this plugin on [Repo plugin Print][https://repo.gbonnaire.fr/product/jexcel-plugin-print]
+Demo is available on [demo Print](https://demo.gbonnaire.fr/jExcel/plugin.print.php)
 
 # Dependencies
 
