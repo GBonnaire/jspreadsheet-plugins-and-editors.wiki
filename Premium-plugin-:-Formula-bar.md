@@ -1,5 +1,8 @@
 # JExcel Plugin : Formula bar
 
+You can buy this plugin on [Repo plugin formulabar][https://repo.gbonnaire.fr/product/jexcel-plugin-formulabar]
+Demo is available on [demo formulabar + editors](https://demo.gbonnaire.fr/jExcel/plugin.formula.php)
+
 # Features
 
 - Tape F2 after selection cell, and your focus is on formula bar for edit.
