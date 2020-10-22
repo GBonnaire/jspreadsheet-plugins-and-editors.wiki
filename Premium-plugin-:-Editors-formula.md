@@ -1,7 +1,7 @@
 # JExcel Plugin : Editor formula
 
 
-You can buy this plugin on [Repo plugin Editors Formula][https://repo.gbonnaire.fr/product/jexcel-plugin-editorsformula]
+You can buy this plugin on [Repo plugin Editors Formula](https://repo.gbonnaire.fr/product/jexcel-plugin-editorsformula)
 Demo is available on [demo formulabar + editors](https://demo.gbonnaire.fr/jExcel/plugin.formula.php)
 
 # Features
