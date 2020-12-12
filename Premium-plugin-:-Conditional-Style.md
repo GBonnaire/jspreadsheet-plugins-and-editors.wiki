@@ -56,7 +56,7 @@
 		<tr>
 			<td><code>criteria (optional)</code></td>
 			<td>Is condition for apply rules. Critera is directly a value or a formula. If not defined, by default is apply to all cells of sheet</td>
-			<td><code>String / Int / Float / Boolean</code></td>
+			<td><code>String / Int / Float / Boolean / Function</code></td>
 			<td><code>{criteria: "=IF(MOD(ROW(),2)==1, true, false)", style:{"background-color": "lightblue"}, stopIfTrue:true},</code></td>
 		</tr>
 		<tr>
