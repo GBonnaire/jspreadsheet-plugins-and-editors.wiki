@@ -1,6 +1,6 @@
 # JExcel Plugin : Print
 
-You can buy this plugin on [Repo plugin Print][https://repo.gbonnaire.fr/product/jexcel-plugin-print]
+You can buy this plugin on [Repo plugin Print](https://repo.gbonnaire.fr/product/jexcel-plugin-print)
 Demo is available on [demo Print](https://demo.gbonnaire.fr/jExcel/plugin.print.php)
 
 # Dependencies
@@ -65,6 +65,12 @@ Demo is available on [demo Print](https://demo.gbonnaire.fr/jExcel/plugin.print.
 			<td>Defined area range</td>
 			<td><code>ArrayOfCoord[x1,y1,x2,y2] or String "A1:B5"</code></td>
 			<td><code>null</code></td>
+		</tr>
+                <tr>
+			<td><code>rowBreaker</code></td>
+			<td>Defined page breaker after number of rows</td>
+			<td><code>Int|"auto"</code></td>
+			<td><code>"auto"</code></td>
 		</tr>
 		<tr>
 			<td><code>style</code></td>
