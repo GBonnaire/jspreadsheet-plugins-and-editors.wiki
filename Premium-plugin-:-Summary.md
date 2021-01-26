@@ -1,7 +1,7 @@
 # JExcel Plugin : Summary
 
 You can buy this plugin on [Repo plugin summary](https://repo.gbonnaire.fr/product/jexcel-plugin-summary)
-Demo is available on [demo Print](https://demo.gbonnaire.fr/jExcel/plugin.summary.php)
+Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.summary.php)
 
 # Dependencies
 
