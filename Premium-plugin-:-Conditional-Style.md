@@ -1,6 +1,7 @@
 # JExcel Plugin : Conditional Style
 
-View demo on [Demo conditionalStyle](https://demo.gbonnaire.fr/jExcel/plugin.conditionnalstyle.php)
+You can buy this plugin on [Repo plugin conditionalStyle](https://repo.gbonnaire.fr/product/jexcel-plugin-conditionalstyle)
+Demo is available on [demo Print](https://demo.gbonnaire.fr/jExcel/plugin.conditionnalstyle.php)
 
 # Dependencies
 
