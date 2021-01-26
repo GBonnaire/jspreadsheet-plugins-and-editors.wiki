@@ -88,29 +88,6 @@ Header on page
 <link rel="stylesheet" href="https://jexcel.net/v7/jsuites.css" type="text/css" />
 <link rel="stylesheet" href="https://jexcel.net/v7/jexcel.css" type="text/css" />
 
-<script src="/path/to/jexcel.summary.js"></script>
-```
-
-Initialize plugin on JExcel
-```JavaScript
-jexcel(document.getElementById('spreadsheet'), {
-	...
-	plugins: [
-      ...
-      { name:'conditionalstyle', plugin:jexcel_conditionalstyle},
-      ...  
-    ],
-    ...
-});
-```
-#### Example
-Header on page
-```HTML
-<script src="https://jexcel.net/v7/jexcel.js"></script>
-<script src="https://jexcel.net/v7/jsuites.js"></script>
-<link rel="stylesheet" href="https://jexcel.net/v7/jsuites.css" type="text/css" />
-<link rel="stylesheet" href="https://jexcel.net/v7/jexcel.css" type="text/css" />
-
 <script src="/path/to/jexcel.conditionalstyle.js"></script>
 <script src="https://cdn.jsdelivr.net/gh/Guillaume-Bo/jexcel-plugins-and-editors@latest/plugins/rowHeaderRename/jexcel.rowHeaderRename.js"></script>
 
