@@ -1,8 +1,10 @@
 # JExcel Plugin : Conditional Style
 
+View demo on [Demo conditionalStyle](https://demo.gbonnaire.fr/jExcel/plugin.conditionnalstyle.php)
+
 # Dependencies
 
-- [JExcel Pro v5](https://www.jexcel.net/v5) or [JExcel Pro v7](https://www.jexcel.net/v7) 
+- [JExcel Pro v7](https://www.jexcel.net/v7) 
 
 
 # Options of plugin
@@ -17,6 +19,12 @@
 		</tr>
 	</thead>
 	<tbody>
+                 <tr>
+			<td><code>allUpdateAlways</code></td>
+			<td>Update all cell on all refresh, when this property is set to false, refresh only cell changed and impacted (linked by formula)</td>
+			<td><code>Boolean</code></td>
+			<td><code>false</code></td>
+		</tr>
 		<tr>
 			<td><code>rules</code></td>
 			<td>Define all rules in order of apply</td>
