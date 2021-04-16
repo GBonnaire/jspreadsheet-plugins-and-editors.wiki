@@ -42,7 +42,7 @@ Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.tooltip.php)
 </table>
 
 ## For translation
-* From general text option defined this text with replace "text_" by "tooltip_"
+*If you use general translator, you can translate this plugin to replace "text_" by "tooltip_"*
 <table>
 	<thead>
 		<tr>
