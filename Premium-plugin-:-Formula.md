@@ -145,7 +145,7 @@ Demo is available on [demo formula](https://demo.gbonnaire.fr/jExcel/plugin.form
 
 # Formula documentation
 
-You can write your documentation of formulas, by default, this documentation is the same of Google Sheet formula. For write your documentation, add new item on the var <code>doc_methods</code>
+You can write your documentation of formulas, by default, this documentation is the same of Google Sheet formula. For write your documentation, add new item on the var <code>jexcel.formulasDoc</code>
 
 1 item of jexcel.formulasDoc is construct like : 
 ```JavaScript
@@ -160,7 +160,7 @@ jexcel.formulasDoc['MYFUNCTION()'] = {
        link:"https://mydocs.domain.ext/doc/123456"
 };
 ```
-Important on jexcel.formulasDo object, define key property formula with () to end else it considers it as a variable.
+Important on <code>jexcel.formulasDoc</code> object, define key property formula with () to end else it considers it as a variable.
 
 <table>
 	<thead>
@@ -184,7 +184,7 @@ Important on jexcel.formulasDo object, define key property formula with () to en
 		</tr>
                 <tr>
 			<td><code>params (Array)</code></td>
-			<td>Array for description parameters with <code>type</code> and <code>comment</code></td>
+			<td>Array for description parameters with for 1 param : <code>type</code> and <code>comment</code></td>
 		</tr>
                 <tr>
 			<td><code>link</code></td>
