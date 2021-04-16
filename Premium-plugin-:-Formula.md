@@ -137,8 +137,8 @@ Demo is available on [demo formula](https://demo.gbonnaire.fr/jExcel/plugin.form
 		</tr>
                 <tr>
                         <td><code>formulabarInput</code></td>
-			<td>Get Element of formulabar</td>
-			<td><code>jexcel.current.plugins.formulabar.formulabarInput</code></td>
+			<td>Get Element of formula</td>
+			<td><code>jexcel.current.plugins.formula.formulabarInput</code></td>
                 </tr>
 	</tbody>
 </table>
@@ -211,7 +211,7 @@ jexcel(document.getElementById('spreadsheet'), {
 	...
 	plugins: [
       ...
-      { name:'formulabar', plugin:jexcel_formula },
+      { name:'formula', plugin:jexcel_formula },
       ...  
     ],
     ...
@@ -225,8 +225,8 @@ Header on page
 <link rel="stylesheet" href="https://jexcel.net/v7/jsuites.css" type="text/css" />
 <link rel="stylesheet" href="https://jexcel.net/v7/jexcel.css" type="text/css" />
 
-<script src="/path/to/jexcel.formulabar.js"></script>
-<link rel="stylesheet" href="/path/to/jexcel.formulabar.css" type="text/css" />
+<script src="/path/to/jexcel.formula.js"></script>
+<link rel="stylesheet" href="/path/to/jexcel.formula.css" type="text/css" />
 <script>
    var MY_CUSTOM_FORMULA = function(a,b) {return a+b;};
    jexcel.formulasDoc["MY_CUSTOM_FORMULA()"] = {syntax:"MY_CUSTOM_FORMULA(number,number)",description:"One custom formula for test"};
@@ -239,7 +239,7 @@ jexcel(document.getElementById('spreadsheet'), {
 	...
 	plugins: [
       ...
-   	{ name:'formulabar', plugin:jexcel_formula },
+   	{ name:'formula', plugin:jexcel_formula },
       ...  
     ],
     ...
