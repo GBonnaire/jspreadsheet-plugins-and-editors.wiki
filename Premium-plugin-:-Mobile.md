@@ -5,7 +5,7 @@ Add in context menu, a new item for edit cell
 
 # Dependencies
 
-- [JExcel Pro v5](https://www.jexcel.net/v5) or [JExcel Pro v7](https://www.jexcel.net/v7) 
+- [JSpreadsheet Pro v7](https://www.jexcel.net/v7) 
 - Materials Icon (You can use font awesome with change icon_menu_open property)
 
 
