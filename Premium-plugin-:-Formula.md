@@ -3,6 +3,8 @@
 You can buy this plugin on [Repo plugin formula](https://repo.gbonnaire.fr/product/jexcel-plugin-formula)
 Demo is available on [demo formula](https://demo.gbonnaire.fr/jExcel/plugin.formula.php)
 
+*This plugin replace old plugin formulabar + editors.formula*
+
 # Features
 
 - Add formulabar for write formula (highlighted)
