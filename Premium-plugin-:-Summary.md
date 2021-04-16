@@ -197,4 +197,4 @@ function AVGSALARY(data) {
 
 # Copyright and license
 
-Copyright [GBonnaire.fr](https://www.gbonnaire.fr) and Code released under the MIT License and requiered license of [Repo.gbonnaire.fr](https://repo.gbonnaire.fr)
+Copyright [GBonnaire.fr](https://www.gbonnaire.fr) and Code released under the commercail License. This plugin requiere license of [Repo.gbonnaire.fr](https://repo.gbonnaire.fr)
