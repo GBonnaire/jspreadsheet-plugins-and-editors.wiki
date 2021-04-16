@@ -149,7 +149,16 @@ You can write your documentation of formulas, by default, this documentation is 
 
 1 item of jexcel.formulasDoc is construct like : 
 ```JavaScript
-jexcel.formulasDoc['MYFUNCTION()'] = {syntax:"MYFUNCTION(value, value)", description:"My custom function description ",examples:"MYFUNCTION(2008, 7) equals 25", params:[{type:"Float", comment:"First value"},{type:"Float", comment:"Second value"}], link:"https://mydocs.domain.ext/doc/123456"};
+jexcel.formulasDoc['MYFUNCTION()'] = {
+       syntax:"MYFUNCTION(value, value)",
+       description:"My custom function description ",
+       examples:"MYFUNCTION(2008, 7) equals 25",
+       params:[
+           {type:"Float", comment:"First value"},
+           {type:"Float", comment:"Second value"}
+        ],
+       link:"https://mydocs.domain.ext/doc/123456"
+};
 ```
 Important on jexcel.formulasDo object, define key property formula with () to end else it considers it as a variable.
 
