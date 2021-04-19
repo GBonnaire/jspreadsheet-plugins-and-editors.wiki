@@ -14,7 +14,7 @@ jSpreadsheet, a lightweight Vanilla JavaScript plugin, can help you create excep
 
 ## Premium plugins
 - [Conditional style](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Conditional-Style)
-- [Formula](https://repo.gbonnaire.fr/product/jexcel-plugin-formula) - *coming soon*
+- [Formula](https://repo.gbonnaire.fr/product/jexcel-plugin-formula)
 - [Formula Editors](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Editors-formula) - *deprecated : Replace by Formula*
 - [Formula Bar](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Formula-bar) - *deprecated : Replace by Formula*
 - [Mobile](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Mobile)
