@@ -98,8 +98,8 @@ Demo is available on [demo formula](https://demo.gbonnaire.fr/jExcel/plugin.form
 			<td>Results</td>
 		</tr>
 		<tr>
-			<td><code>text_param</code></td>
-			<td>Parameter</td>
+			<td><code>text_parameters</code></td>
+			<td>Parameters</td>
 		</tr>
 		<tr>
 			<td><code>text_link</code></td>
