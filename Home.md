@@ -18,7 +18,7 @@ jSpreadsheet, a lightweight Vanilla JavaScript plugin, can help you create excep
 - [Formula Editors](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Editors-formula) - *deprecated : Replace by Formula*
 - [Formula Bar](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Formula-bar) - *deprecated : Replace by Formula*
 - [Mobile](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Mobile)
-- [Open File](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-OpenFile)
+- [Open File](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Open-file)
 - [PivotTable](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Pivot-Table)
 - [Print](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Print)
 - [Private Cloud](https://repo.gbonnaire.fr/product/jexcel-plugin-privatecloud) - *coming soon*
