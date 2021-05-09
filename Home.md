@@ -14,18 +14,18 @@ jSpreadsheet, a lightweight Vanilla JavaScript plugin, can help you create excep
 
 ## Premium plugins
 - [Conditional style](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Conditional-Style)
-- [Formula](https://repo.gbonnaire.fr/product/jexcel-plugin-formula)
+- [Formula](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Formula)
 - [Formula Editors](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Editors-formula) - *deprecated : Replace by Formula*
 - [Formula Bar](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Formula-bar) - *deprecated : Replace by Formula*
 - [Mobile](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Mobile)
-- [Open File](https://repo.gbonnaire.fr/product/jexcel-plugin-openfile) - *coming soon*/
+- [Open File](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-OpenFile)
 - [PivotTable](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Pivot-Table)
 - [Print](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Print)
 - [Private Cloud](https://repo.gbonnaire.fr/product/jexcel-plugin-privatecloud) - *coming soon*
 - [Search Advanced](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Search-Advanced) - *coming soon*
 - [Statistics Formula](https://repo.gbonnaire.fr/product/jexcel-formula-statistics) - *coming soon*
 - [Summary](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Summary)
-- [Tooltip](https://repo.gbonnaire.fr/product/jexcel-plugin-tooltip) - *coming soon*
+- [Tooltip](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/wiki/Premium-plugin-:-Tooltip)
 
 ## Free plugins
 - [Auto Width](https://github.com/Guillaume-Bo/jexcel-plugins-and-editors/tree/master/plugins/autoWidth)
