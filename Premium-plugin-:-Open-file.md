@@ -76,11 +76,11 @@ Demo is available on [demo formula](https://demo.gbonnaire.fr/jExcel/plugin.open
 		</tr>
 		<tr>
 			<td><code>text_loading_loadingsheet</code></td>
-			<td>Load style from file</td>
+			<td>Loading sheet</td>
 		</tr>
 		<tr>
 			<td><code>text_loading_creatingsheet</code></td>
-			<td>Loading sheet</td>
+			<td>Creating sheet</td>
 		</tr>
 		<tr>
 			<td><code>text_loading_loadingdata</code></td>
