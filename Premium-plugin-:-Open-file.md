@@ -74,6 +74,22 @@ Demo is available on [demo formula](https://demo.gbonnaire.fr/jExcel/plugin.open
 			<td><code>text_popup_loadstyle</code></td>
 			<td>Load style from file</td>
 		</tr>
+		<tr>
+			<td><code>text_loading_loadingsheet</code></td>
+			<td>Load style from file</td>
+		</tr>
+		<tr>
+			<td><code>text_loading_creatingsheet</code></td>
+			<td>Loading sheet</td>
+		</tr>
+		<tr>
+			<td><code>text_loading_loadingdata</code></td>
+			<td>Loading data in</td>
+		</tr>
+		<tr>
+			<td><code>text_loading_calculatesheet</code></td>
+			<td>Calculate data in</td>
+		</tr>
 	</tbody>
 </table>
 
