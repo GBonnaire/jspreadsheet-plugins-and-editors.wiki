@@ -1,7 +1,7 @@
 # JExcel Plugin : openFile
 
 You can buy this plugin on [Repo plugin openFile](https://repo.gbonnaire.fr/product/jexcel-plugin-openfile)
-Demo is available on [demo formula](https://demo.gbonnaire.fr/jExcel/plugin.openfile.php)
+Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.openfile.php)
 
 
 # Features
