@@ -5,7 +5,7 @@ Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.pivottable.p
 
 # Dependencies
 
-- [JExcel Pro v7](https://www.jexcel.net/v7) 
+- [JSpreadsheet Pro v7](https://www.jspreadsheet.com/v7) 
 
 
 # Options of plugin
@@ -87,6 +87,12 @@ Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.pivottable.p
 			<td><code>[]</code></td>
 		</tr>
 		<tr>
+			<td><code>slicersOptions</code></td>
+			<td>List of options for each column name ("A") or column index (0 = first column)</td>
+			<td><code>Object</code></td>
+			<td><code>{}</code></td>
+		</tr>
+		<tr>
 			<td><code>slicersSortBy</code></td>
 			<td>Custom sort slicers (function with indexSlicers)</td>
 			<td><code>function</code></td>
@@ -157,12 +163,12 @@ Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.pivottable.p
 		<tr>
 			<td><code>setData(Array) -> Void</code></td>
 			<td>Defined data for pivotTable</td>
-			<td><code>jexcel.current.plugins.pivotTable.setData([[1,2,3],[4,5,6]]);</code></td>
+			<td><code>jspreadsheet.current.plugins.pivotTable.setData([[1,2,3],[4,5,6]]);</code></td>
 		</tr>
 		<tr>
 			<td><code>updatePivot() -> Void</code></td>
 			<td>refresh pivot from data</td>
-			<td><code>jexcel.current.plugins.pivotTable.updatePivot();</code></td>
+			<td><code>jspreadsheet.current.plugins.pivotTable.updatePivot();</code></td>
 		</tr>
 	</tbody>
 </table>
@@ -171,17 +177,17 @@ Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.pivottable.p
 
 Header on page
 ```HTML
-<script src="https://jexcel.net/v7/jexcel.js"></script>
-<script src="https://jexcel.net/v7/jsuites.js"></script>
-<link rel="stylesheet" href="https://jexcel.net/v7/jsuites.css" type="text/css" />
-<link rel="stylesheet" href="https://jexcel.net/v7/jexcel.css" type="text/css" />
+<script src="https://jspreadsheet.com/v7/jspreadsheet.js"></script>
+<script src="https://jspreadsheet.com/v7/jsuites.js"></script>
+<link rel="stylesheet" href="https://jspreadsheet.com/v7/jsuites.css" type="text/css" />
+<link rel="stylesheet" href="https://jspreadsheet.com/v7/jspreadsheet.css" type="text/css" />
 
 <script src="/path/to/jexcel.pivotTable.js"></script>
 ```
 
 Initialize plugin on JExcel
 ```JavaScript
-jexcel(document.getElementById('spreadsheet'), {
+jspreadsheet(document.getElementById('spreadsheet'), {
 	...
 	plugins: [
       ...
@@ -239,4 +245,4 @@ jexcel(document.getElementById('spreadsheet'), {
 
 # Copyright and license
 
-Copyright [GBonnaire.fr](https://www.gbonnaire.fr) and Code released under the commercail License. This plugin requiere license of [Repo.gbonnaire.fr](https://repo.gbonnaire.fr)
+Copyright [GBonnaire.fr](https://www.gbonnaire.fr) and Code released under the commercial License. This plugin requiere license of [Repo.gbonnaire.fr](https://repo.gbonnaire.fr)
