@@ -1,12 +1,17 @@
-# JExcel Plugin : Conditional Style
+# JSpreadsheet Plugin : Conditional Style
+
+## For JSpreadsheet v7 
 
 You can buy this plugin on [Repo plugin conditionalStyle](https://repo.gbonnaire.fr/product/jexcel-plugin-conditionalstyle)
 Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.conditionnalstyle.php)
 
+## For JSpreadsheet v8:
+*Coming soon*
+
 # Dependencies
 
-- [JExcel Pro v7](https://www.jexcel.net/v7) 
-
+- for v7 [JSpreadsheet Pro v7](https://www.jspreadsheet.com/v7) 
+- for v8 [JSpreadsheet Pro v7](https://www.jspreadsheet.com/v8) 
 
 # Options of plugin
 
@@ -20,7 +25,7 @@ Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.conditionnal
 		</tr>
 	</thead>
 	<tbody>
-                 <tr>
+        <tr>
 			<td><code>allUpdateAlways</code></td>
 			<td>Update all cell on all refresh, when this property is set to false, refresh only cell changed and impacted (linked by formula)</td>
 			<td><code>Boolean</code></td>
@@ -36,7 +41,7 @@ Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.conditionnal
 			<td><code>pathClassName</code></td>
 			<td>Path css class name. When you apply style, this plugin create a new class CSS, and this path can specific spreadsheet to apply</td>
 			<td><code>String</code></td>
-			<td><code>.jexcel tbody tr td</code></td>
+			<td><code>.jss tbody tr td</code></td>
 		</tr>
 	</tbody>
 </table>
@@ -84,7 +89,19 @@ Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.conditionnal
 			<td><code>stopIfTrue (optional)</code></td>
 			<td>this option like Excel, if rule is apply, stop apply conditional style for this cell (no go check next rule). By Default is <code>false</code></td>
 			<td><code>Boolean</code></td>
-			<td><code>&lt;i class="context_icon material-icons"&gt;create&lt;/i&gt;</code></td>
+			<td><code>{range:"B1:B10;1:1", criteria: "Honda", class:"cellAlert", stopIfTrue:true},</code></td>
+		</tr>
+		<tr>
+			<td><code>applyOn (optional) - only on v8</code></td>
+			<td>Defined where this rules is applied.  of worksheet Id. By Default is <code>null</code></td>
+			<td><code>Array/String</code></td>
+			<td><code>{range:"B1:B10;1:1", criteria: "Honda", class:"cellAlert", applyOn:["worksheet_1", "worksheet_2"]},</code></td>
+		</tr>
+		<tr>
+			<td><code>criteriaOnProcessedValue (optional) - only on v8</code></td>
+			<td>Make a criteria on processed value, by default is on value and formula executed. By Default is <code>false</code></td>
+			<td><code>Boolean</code></td>
+			<td><code>{range:"B1:B10;1:1", criteria: "Honda", class:"cellAlert", criteriaOnProcessedValue:true},</code></td>
 		</tr>
 	</tbody>
 </table>
@@ -104,27 +121,27 @@ Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.conditionnal
 		<tr>
 			<td><code>addRule(Range<String>, Criteria<String|Int|Float|Boolean>, Style<String>, Class<String>, Position<Int>) -> Void</code></td>
 			<td>Create new rule</td>
-			<td><code>jexcel.current.plugins.conditionalstyle.addRule("B:B", ">3000", "color: red;", null, 1);</code></td>
+			<td><code>jspreadsheet.current.plugins.conditionalstyle.addRule("B:B", ">3000", "color: red;", null, 1);</code></td>
 		</tr>
 		<tr>
 			<td><code>editRule(Position<Int>, Range<String>, Criteria<String|Int|Float|Boolean>, Style<String>, Class<String>) -> Void</code></td>
 			<td>Edit rule on specific position</td>
-			<td><code>jexcel.current.plugins.conditionalstyle.editRule(1, "B:B", "<3000", "color: red;", null);</code></td>
+			<td><code>jspreadsheet.current.plugins.conditionalstyle.editRule(1, "B:B", "<3000", "color: red;", null);</code></td>
 		</tr>
 		<tr>
 			<td><code>getCSS() -> String</code></td>
 			<td>Get all CSS of styles. Use for example with print plugin</td>
-			<td><code>{ name:'print', plugin:jexcel_print, options:{style:function(obj) { return obj.plugins.conditionalstyle.getCSS(); }} },</code></td>
+			<td><code>{ name:'print', plugin:jss_print, options:{style:function(obj) { return obj.plugins.conditionalstyle.getCSS(); }} },</code></td>
 		</tr>
 		<tr>
 			<td><code>moveRulePosition(Position<Int>, NewPosition<Int>) -> Void</code></td>
 			<td>Move rule to specific position</td>
-			<td><code>jexcel.current.plugins.conditionalstyle.moveRulePosition(1, 3);</code></td>
+			<td><code>jspreadsheet.current.plugins.conditionalstyle.moveRulePosition(1, 3);</code></td>
 		</tr>
 		<tr>
 			<td><code>removeRule(Position<Int>) -> Void</code></td>
 			<td>Remove rule on specific position</td>
-			<td><code>jexcel.current.plugins.conditionalstyle.removeRule(3);</code></td>
+			<td><code>jspreadsheet.current.plugins.conditionalstyle.removeRule(3);</code></td>
 		</tr>
 	</tbody>
 </table>
@@ -133,21 +150,21 @@ Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.conditionnal
 
 Header on page
 ```HTML
-<script src="https://jexcel.net/v7/jexcel.js"></script>
-<script src="https://jexcel.net/v7/jsuites.js"></script>
-<link rel="stylesheet" href="https://jexcel.net/v7/jsuites.css" type="text/css" />
-<link rel="stylesheet" href="https://jexcel.net/v7/jexcel.css" type="text/css" />
+<script src="https://jspreadsheet.com/v7/jspreadsheet.js"></script>
+<script src="https://jspreadsheet.com/v7/jsuites.js"></script>
+<link rel="stylesheet" href="https://jspreadsheet.com/v7/jsuites.css" type="text/css" />
+<link rel="stylesheet" href="https://jspreadsheet.com/v7/jspreadsheet.css" type="text/css" />
 
-<script src="/path/to/jexcel.conditionalstyle.js"></script>
+<script src="/path/to/jss.conditionalstyle.js"></script>
 ```
 
-Initialize plugin on JExcel
+Initialize plugin on JSpreadsheet
 ```JavaScript
-jexcel(document.getElementById('spreadsheet'), {
+jspreadsheet(document.getElementById('spreadsheet'), {
 	...
 	plugins: [
       ...
-      { name:'conditionalstyle', plugin:jexcel_conditionalstyle},
+      { name:'conditionalstyle', plugin:jss_conditionalstyle},
       ...  
     ],
     ...
@@ -156,28 +173,28 @@ jexcel(document.getElementById('spreadsheet'), {
 #### Example
 Header on page
 ```HTML
-<script src="https://jexcel.net/v7/jexcel.js"></script>
-<script src="https://jexcel.net/v7/jsuites.js"></script>
-<link rel="stylesheet" href="https://jexcel.net/v7/jsuites.css" type="text/css" />
-<link rel="stylesheet" href="https://jexcel.net/v7/jexcel.css" type="text/css" />
+<script src="https://jspreadsheet.com/v7/jspreadsheet.js"></script>
+<script src="https://jspreadsheet.com/v7/jsuites.js"></script>
+<link rel="stylesheet" href="https://jspreadsheet.com/v7/jsuites.css" type="text/css" />
+<link rel="stylesheet" href="https://jspreadsheet.com/v7/jspreadsheet.css" type="text/css" />
 
-<script src="/path/to/jexcel.conditionalstyle.js"></script>
+<script src="/path/to/jspreadsheet.conditionalstyle.js"></script>
 
 <style>    
-    .jexcel tbody tr td.cellAlert {
+    .jss tbody tr td.cellAlert {
         background-color: #f46e42!important;
         color: #ffffff;
     }    
 </style>
 ```
 
-Initialize plugin on JExcel
+Initialize plugin on JSpreadsheet
 ```JavaScript
-jexcel(document.getElementById('spreadsheet'), {
+jspreadsheet(document.getElementById('spreadsheet'), {
 	...
 	plugins: [
       ...
-   		{ name:'conditionalstyle', plugin:jexcel_conditionalstyle, options:{rules:[
+   		{ name:'conditionalstyle', plugin:jss_conditionalstyle, options:{rules:[
    			// #Rules 1 : For Range B1:B10 and Row 1, cell = Honda use ClassCss cellAlert
 	                {range:"B1:B10;1:1", criteria: "Honda", class:"cellAlert"}, 
 	                // #Rule 2 : All data of Column G if value > 3000, apply this style and stop here (no check next rules if true)
@@ -196,4 +213,4 @@ jexcel(document.getElementById('spreadsheet'), {
 
 # Copyright and license
 
-Copyright [GBonnaire.fr](https://www.gbonnaire.fr) and Code released under the commercail License. This plugin requiere license of [Repo.gbonnaire.fr](https://repo.gbonnaire.fr)
+Copyright [GBonnaire.fr](https://www.gbonnaire.fr) and Code released under the commercial License. This plugin requieres license of [Repo.gbonnaire.fr](https://repo.gbonnaire.fr)
