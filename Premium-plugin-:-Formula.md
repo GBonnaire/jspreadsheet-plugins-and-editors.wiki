@@ -1,7 +1,11 @@
-# JExcel Plugin : Formula
+# JSpreadsheet Plugin : Formula
 
+## For JSpreadsheet v7:
 You can buy this plugin on [Repo plugin formula](https://repo.gbonnaire.fr/product/jexcel-plugin-formula)
 Demo is available on [demo formula](https://demo.gbonnaire.fr/jExcel/plugin.formula.php)
+
+## For JSpreadsheet v8:
+*Coming soon*
 
 *This plugin replace old plugin formulabar + editors.formula*
 
@@ -19,8 +23,8 @@ Demo is available on [demo formula](https://demo.gbonnaire.fr/jExcel/plugin.form
 
 # Dependencies
 
-- [JSpreadsheet Pro v7](https://www.jspreadsheet.net/v7) 
-
+- for v7 [JSpreadsheet Pro v7](https://www.jspreadsheet.com/v7) 
+- for v8 [JSpreadsheet Pro v8](https://www.jspreadsheet.com/v8) 
 
 # Options of plugin
 <table>
@@ -72,7 +76,7 @@ Demo is available on [demo formula](https://demo.gbonnaire.fr/jExcel/plugin.form
 	</tbody>
 </table>
 
-## For translation
+## For translation (only for v7)
 <table>
 	<thead>
 		<tr>
@@ -123,33 +127,33 @@ Demo is available on [demo formula](https://demo.gbonnaire.fr/jExcel/plugin.form
 		<tr>
 			<td><code>hideBar() → Void</code></td>
 			<td>Hide formula bar</td>
-			<td><code>jexcel.current.plugins.formula.hide();</code></td>
+			<td><code>jspreadsheet.current.plugins.formula.hide();</code></td>
 		</tr>
                 <tr>
 			<td><code>refreshDoc() → Void</code></td>
 			<td>Refresh Documentation after edit element of Formula documentation</td>
-			<td><code>jexcel.current.plugins.formula.refreshDoc();</code></td>
+			<td><code>jspreadsheet.current.plugins.formula.refreshDoc();</code></td>
 		</tr>
                 <tr>
 			<td><code>showBar() → Void</code></td>
 			<td>Show formula bar</td>
-			<td><code>jexcel.current.plugins.formula.show();</code></td>
+			<td><code>jspreadsheet.current.plugins.formula.show();</code></td>
 		</tr>
                 <tr>
                         <td><code>formulabarInput</code></td>
 			<td>Get Element of formula</td>
-			<td><code>jexcel.current.plugins.formula.formulabarInput</code></td>
+			<td><code>jspreadsheet.current.plugins.formula.formulabarInput</code></td>
                 </tr>
 	</tbody>
 </table>
 
 # Formula documentation
 
-You can write your documentation of formulas, by default, this documentation is the same of Google Sheet formula. For write your documentation, add new item on the var <code>jexcel.formulasDoc</code>
+You can write your documentation of formulas, by default, this documentation is the same of Google Sheet formula. For write your documentation, add new item on the var <code>jspreadsheet.formulasDoc</code>
 
-1 item of jexcel.formulasDoc is construct like : 
+1 item of jspreadsheet.formulasDoc is construct like : 
 ```JavaScript
-jexcel.formulasDoc['MYFUNCTION()'] = {
+jspreadsheet.formulasDoc['MYFUNCTION()'] = {
        syntax:"MYFUNCTION(value, value)",
        description:"My custom function description ",
        examples:"MYFUNCTION(2008, 7) equals 25",
@@ -160,7 +164,7 @@ jexcel.formulasDoc['MYFUNCTION()'] = {
        link:"https://mydocs.domain.ext/doc/123456"
 };
 ```
-Important on <code>jexcel.formulasDoc</code> object, define key property formula with () to end else it considers it as a variable.
+Important on <code>jspreadsheet.formulasDoc</code> object, define key property formula with () to end else it considers it as a variable.
 
 <table>
 	<thead>
@@ -196,22 +200,22 @@ Important on <code>jexcel.formulasDoc</code> object, define key property formula
 # Get started
 Header on page
 ```HTML
-<script src="https://jexcel.net/v7/jexcel.js"></script>
-<script src="https://jexcel.net/v7/jsuites.js"></script>
-<link rel="stylesheet" href="https://jexcel.net/v7/jsuites.css" type="text/css" />
-<link rel="stylesheet" href="https://jexcel.net/v7/jexcel.css" type="text/css" />
+<script src="https://jspreadsheet.com/v7/jspreadsheet.js"></script>
+<script src="https://jspreadsheet.com/v7/jsuites.js"></script>
+<link rel="stylesheet" href="https://jspreadsheet.com/v7/jsuites.css" type="text/css" />
+<link rel="stylesheet" href="https://jspreadsheet.com/v7/jspreadsheet.css" type="text/css" />
 
-<script src="/path/to/jexcel.formula.js"></script>
-<link rel="stylesheet" href="/path/to/jexcel.formula.css" type="text/css" />
+<script src="/path/to/jss.formula.js"></script>
+<link rel="stylesheet" href="/path/to/jss.formula.css" type="text/css" />
 ```
 
 Initialize plugin on JExcel
 ```JavaScript
-jexcel(document.getElementById('spreadsheet'), {
+jspreadsheet(document.getElementById('spreadsheet'), {
 	...
 	plugins: [
       ...
-      { name:'formula', plugin:jexcel_formula },
+      { name:'formula', plugin:jss_formula },
       ...  
     ],
     ...
@@ -220,26 +224,26 @@ jexcel(document.getElementById('spreadsheet'), {
 ## Example with custom formula
 Header on page
 ```HTML
-<script src="https://jexcel.net/v7/jexcel.js"></script>
-<script src="https://jexcel.net/v7/jsuites.js"></script>
-<link rel="stylesheet" href="https://jexcel.net/v7/jsuites.css" type="text/css" />
-<link rel="stylesheet" href="https://jexcel.net/v7/jexcel.css" type="text/css" />
+<script src="https://jspreadsheet.com/v7/jspreadsheet.js"></script>
+<script src="https://jspreadsheet.com/v7/jsuites.js"></script>
+<link rel="stylesheet" href="https://jspreadsheet.com/v7/jsuites.css" type="text/css" />
+<link rel="stylesheet" href="https://jspreadsheet.com/v7/jspreadsheet.css" type="text/css" />
 
-<script src="/path/to/jexcel.formula.js"></script>
-<link rel="stylesheet" href="/path/to/jexcel.formula.css" type="text/css" />
+<script src="/path/to/jss.formula.js"></script>
+<link rel="stylesheet" href="/path/to/jss.formula.css" type="text/css" />
 <script>
    var MY_CUSTOM_FORMULA = function(a,b) {return a+b;};
-   jexcel.formulasDoc["MY_CUSTOM_FORMULA()"] = {syntax:"MY_CUSTOM_FORMULA(number,number)",description:"One custom formula for test"};
+   jspreadsheet.formulasDoc["MY_CUSTOM_FORMULA()"] = {syntax:"MY_CUSTOM_FORMULA(number,number)",description:"One custom formula for test"};
 </script>
 ```
 
 Initialize plugin on JExcel
 ```JavaScript
-jexcel(document.getElementById('spreadsheet'), {
+jspreadsheet(document.getElementById('spreadsheet'), {
 	...
 	plugins: [
       ...
-   	{ name:'formula', plugin:jexcel_formula },
+   	{ name:'formula', plugin:jss_formula },
       ...  
     ],
     ...
