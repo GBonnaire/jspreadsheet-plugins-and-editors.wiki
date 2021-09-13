@@ -11,7 +11,7 @@ Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.conditionnal
 # Dependencies
 
 - for v7 [JSpreadsheet Pro v7](https://www.jspreadsheet.com/v7) 
-- for v8 [JSpreadsheet Pro v7](https://www.jspreadsheet.com/v8) 
+- for v8 [JSpreadsheet Pro v8](https://www.jspreadsheet.com/v8) 
 
 # Options of plugin
 
