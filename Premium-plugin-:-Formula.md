@@ -209,7 +209,7 @@ Header on page
 <link rel="stylesheet" href="/path/to/jss.formula.css" type="text/css" />
 ```
 
-Initialize plugin on JExcel
+Initialize plugin on JSpreadsheet
 ```JavaScript
 jspreadsheet(document.getElementById('spreadsheet'), {
 	...
@@ -237,7 +237,7 @@ Header on page
 </script>
 ```
 
-Initialize plugin on JExcel
+Initialize plugin on JSpreadsheet
 ```JavaScript
 jspreadsheet(document.getElementById('spreadsheet'), {
 	...
