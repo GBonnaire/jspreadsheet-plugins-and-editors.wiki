@@ -1,3 +1,6 @@
+# Plugin Deprecated
+Please use new plugin formula : [Plugin formula](https://github.com/GBonnaire/jspreadsheet-plugins-and-editors/wiki/Premium-plugin-:-Formula)
+
 # JExcel Plugin : Formula bar
 
 You can buy this plugin on [Repo plugin formulabar](https://repo.gbonnaire.fr/product/jexcel-plugin-formulabar)
