@@ -1,3 +1,5 @@
+# Plugin Deprecated
+Please use new plugin formula : [Plugin formula](https://github.com/GBonnaire/jspreadsheet-plugins-and-editors/wiki/Premium-plugin-:-Formula)
 # JExcel Plugin : Editor formula
 
 
