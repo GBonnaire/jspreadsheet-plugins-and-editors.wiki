@@ -5,7 +5,8 @@ You can buy this plugin on [Repo plugin formula](https://repo.gbonnaire.fr/produ
 Demo is available on [demo formula](https://demo.gbonnaire.fr/jExcel/plugin.formula.php)
 
 ## For JSpreadsheet v8:
-*Coming soon*
+You can buy this plugin on [Repo plugin formula](https://repo.gbonnaire.fr/product/jss-plugin-formula)
+Demo coming soon
 
 *This plugin replace old plugin formulabar + editors.formula*
 
