@@ -25,7 +25,7 @@ Demo coming soon
 # Dependencies
 
 - for v7 [JSpreadsheet Pro v7](https://www.jspreadsheet.com/v7) 
-- for v8 [JSpreadsheet Pro v8](https://www.jspreadsheet.com/v8) 
+- for v8 [JSpreadsheet Pro v8](https://www.jspreadsheet.com/v8) and [Formula-Pro](https://jspreadsheet.com/products/formulas)
 
 # Options of plugin
 <table>
@@ -77,7 +77,7 @@ Demo coming soon
 	</tbody>
 </table>
 
-## For translation (only for v7)
+## For translation (required on v7)
 <table>
 	<thead>
 		<tr>
@@ -113,7 +113,16 @@ Demo coming soon
 	</tbody>
 </table>
 
-
+For JSS v8 you can use dictionnary with jSuites
+```JavaScript
+jSuites.setDictionary({
+    "Example": "Exemple",
+    "Results": "Resultats",
+    "Parameters": "Paramètres",
+    "Learn more": "En savoir plus",
+    "Read more": "Lire plus",
+});
+```
 # Methods of plugin
 
 <table>
@@ -199,12 +208,26 @@ Important on <code>jspreadsheet.formulasDoc</code> object, define key property f
 </table>
 
 # Get started
-Header on page
+Header on page for v7
 ```HTML
 <script src="https://jspreadsheet.com/v7/jspreadsheet.js"></script>
 <script src="https://jspreadsheet.com/v7/jsuites.js"></script>
 <link rel="stylesheet" href="https://jspreadsheet.com/v7/jsuites.css" type="text/css" />
 <link rel="stylesheet" href="https://jspreadsheet.com/v7/jspreadsheet.css" type="text/css" />
+
+<script src="/path/to/jss.formula.js"></script>
+<link rel="stylesheet" href="/path/to/jss.formula.css" type="text/css" />
+```
+
+Header on page for v8
+```HTML
+<script src="https://jsuites.net/v4/jsuites.js"></script>
+<link rel="stylesheet" href="https://jsuites.net/v4/jsuites.css" type="text/css" />
+
+<script src="https://jspreadsheet.com/v8/jspreadsheet.js"></script>
+<link rel="stylesheet" href="https://jspreadsheet.com/v7/jspreadsheet.css" type="text/css" />
+
+<script src="http://www.jspreadsheet.com/v8/plugins/formula-pro.js"></script>
 
 <script src="/path/to/jss.formula.js"></script>
 <link rel="stylesheet" href="/path/to/jss.formula.css" type="text/css" />
@@ -223,15 +246,8 @@ jspreadsheet(document.getElementById('spreadsheet'), {
 });
 ```
 ## Example with custom formula
-Header on page
+Add on header of page after loading plugin
 ```HTML
-<script src="https://jspreadsheet.com/v7/jspreadsheet.js"></script>
-<script src="https://jspreadsheet.com/v7/jsuites.js"></script>
-<link rel="stylesheet" href="https://jspreadsheet.com/v7/jsuites.css" type="text/css" />
-<link rel="stylesheet" href="https://jspreadsheet.com/v7/jspreadsheet.css" type="text/css" />
-
-<script src="/path/to/jss.formula.js"></script>
-<link rel="stylesheet" href="/path/to/jss.formula.css" type="text/css" />
 <script>
    var MY_CUSTOM_FORMULA = function(a,b) {return a+b;};
    jspreadsheet.formulasDoc["MY_CUSTOM_FORMULA()"] = {syntax:"MY_CUSTOM_FORMULA(number,number)",description:"One custom formula for test"};
@@ -253,4 +269,4 @@ jspreadsheet(document.getElementById('spreadsheet'), {
 
 # Copyright and license
 
-Copyright [GBonnaire.fr](https://www.gbonnaire.fr) and Code released under the commercail License. This plugin requieres license of [Repo.gbonnaire.fr](https://repo.gbonnaire.fr)
+Copyright [GBonnaire.fr](https://www.gbonnaire.fr) and Code released under the commercial License. This plugin requiere license of [Repo.gbonnaire.fr](https://repo.gbonnaire.fr)
