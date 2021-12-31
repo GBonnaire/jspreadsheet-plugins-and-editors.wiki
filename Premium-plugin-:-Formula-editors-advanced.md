@@ -1,4 +1,4 @@
-# JSpreadsheet Plugin : Formula
+# JSpreadsheet Plugin : Formula editors advanced
 
 ## For JSpreadsheet v7:
 You can buy this plugin on [Repo plugin formula](https://repo.gbonnaire.fr/product/jexcel-plugin-formula)
