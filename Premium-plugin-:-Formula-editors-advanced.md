@@ -8,8 +8,6 @@ Demo is available on [demo formula](https://demo.gbonnaire.fr/jExcel/plugin.form
 You can buy this plugin on [Repo plugin formula](https://repo.gbonnaire.fr/product/jss-plugin-formula)
 Demo coming soon
 
-*This plugin replace old plugin formulabar + editors.formula*
-
 # Features
 
 - Add formulabar for write formula (highlighted)
@@ -46,7 +44,7 @@ Demo coming soon
 		</tr>
 		<tr>
 			<td><code>allowMultiline</code></td>
-			<td>Allow multiline in formulabar</td>
+			<td>Allow multiline in editor</td>
 			<td><code>Boolean</code></td>
 			<td><code>true</code></td>
 		</tr>
@@ -70,9 +68,15 @@ Demo coming soon
 		</tr>
 		<tr>
 			<td><code>allowFormulaOnTypes</code></td>
-			<td>Allow type of cell write formula start by "=". Each type is separate by space</td>
+			<td>Allow type of cell write formula start by "=". Each type is separate by space (@Since 2.1.0)</td>
 			<td><code>String</code></td>
 			<td><code>number text</code></td>
+		</tr>
+                <tr>
+			<td><code>separatorOfArguments</code></td>
+			<td>Separate of arguments in documentation</td>
+			<td><code>String</code></td>
+			<td><code>,</code></td>
 		</tr>
 	</tbody>
 </table>
@@ -113,7 +117,7 @@ Demo coming soon
 	</tbody>
 </table>
 
-For JSS v8 you can use dictionnary with jSuites
+For JSS v8 you can use dictionary with jSuites
 ```JavaScript
 jSuites.setDictionary({
     "Example": "Exemple",
@@ -225,9 +229,9 @@ Header on page for v8
 <link rel="stylesheet" href="https://jsuites.net/v4/jsuites.css" type="text/css" />
 
 <script src="https://jspreadsheet.com/v8/jspreadsheet.js"></script>
-<link rel="stylesheet" href="https://jspreadsheet.com/v7/jspreadsheet.css" type="text/css" />
+<link rel="stylesheet" href="https://jspreadsheet.com/v8/jspreadsheet.css" type="text/css" />
 
-<script src="http://www.jspreadsheet.com/v8/plugins/formula-pro.js"></script>
+<script src="http://www.jspreadsheet.com/v8/plugins/formula.js"></script>
 
 <script src="/path/to/jss.formula.js"></script>
 <link rel="stylesheet" href="/path/to/jss.formula.css" type="text/css" />
