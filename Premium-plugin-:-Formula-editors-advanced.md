@@ -243,7 +243,15 @@ jspreadsheet(document.getElementById('spreadsheet'), {
 	...
 	plugins: [
       ...
-      { name:'formula', plugin:jss_formula },
+      { 
+         name:'formula',
+         plugin:jss_formula,
+         options:{
+            allowFormulaOnTypes: "myCustomEditor",
+            allowAutocomplete: false,
+            allowHelper: false,
+         }
+      },
       ...  
     ],
     ...
