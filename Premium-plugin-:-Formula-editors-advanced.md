@@ -169,7 +169,7 @@ You can write your documentation of formulas, by default, this documentation is 
 ```JavaScript
 jspreadsheet.formulasDoc['MYFUNCTION()'] = {
        syntax:"MYFUNCTION(value, value)",
-       description:"My custom function description ",
+       about:"My custom function description ",
        examples:"MYFUNCTION(2008, 7) equals 25",
        params:[
            {type:"Float", comment:"First value"},
@@ -262,7 +262,7 @@ Add on header of page after loading plugin
 ```HTML
 <script>
    var MY_CUSTOM_FORMULA = function(a,b) {return a+b;};
-   jspreadsheet.formulasDoc["MY_CUSTOM_FORMULA()"] = {syntax:"MY_CUSTOM_FORMULA(number,number)",description:"One custom formula for test"};
+   jspreadsheet.formulasDoc["MY_CUSTOM_FORMULA()"] = {syntax:"MY_CUSTOM_FORMULA(number,number)",about:"One custom formula for test"};
 </script>
 ```
 
