@@ -6,7 +6,7 @@ You can buy this plugin on [Repo plugin conditionalStyle](https://repo.gbonnaire
 Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.conditionnalstyle.php)
 
 ## For JSpreadsheet v8:
-*Coming soon*
+Plugin available on [Repo plugin conditionalStyle for JSSv8](https://repo.gbonnaire.fr/product/jss-plugin-conditionalstyle)
 
 # Dependencies
 
@@ -210,6 +210,33 @@ jspreadsheet(document.getElementById('spreadsheet'), {
 });
 ```
 
+Other example with function and relative cell:
+```JavaScript
+jspreadsheet(document.getElementById('spreadsheet), {
+    plugins:[
+        { name:'conditionalstyle', plugin:jss_conditionalstyle, options:{rules:[
+                     // Criteria with formula relation position
+                     {criteria: "=IF(VALUE(COL()-1,ROW(),TRUE)==1, true, false)", style:{"background-color": "lightblue"}, stopIfTrue:true},
+                     // Criteria with function        
+                     {range:"1:1", criteria: function(worksheet, cellEl, col, row, val) {return ((col+1) % 2==0 && val=="OK")}, class:"cellAlert"}, 
+                     // Criteria with function name
+                     {range:"F:F", criteria: checkCell, style:{"color": "red", "font-weight":"bold", "background-color": "LightPink"}},
+                     // Criteria with bool
+                     {range:"E:E", criteria: true, style:"background-color:green"},
+             ]}
+         }, 
+     ],
+});
+
+function checkCell(worksheet, cellEl, col, row, val) {
+    // get value relative cell
+    var value = worksheet.getValueFromCoords(col-1, row, true); // get processed value from cell to left
+    if(value == "OK") {
+         return true;
+    }
+    return false;
+}
+```
 
 # Copyright and license
 
