@@ -1,11 +1,11 @@
-# JExcel Plugin : Print
+# JSpreadsheet Plugin : Print
 
-You can buy this plugin on [Repo plugin Print](https://repo.gbonnaire.fr/product/jexcel-plugin-print)
+You can buy this plugin on [Repo plugin Print](https://repo.gbonnaire.fr/product/jss-plugin-print)
 Demo is available on [demo Print](https://demo.gbonnaire.fr/jExcel/plugin.print.php)
 
 # Dependencies
 
-- [JSpreadsheet Pro v7](https://www.jspreadsheet.com)
+- [JSpreadsheet Pro v8+](https://www.jspreadsheet.com)
 
 
 # Options of plugin
@@ -250,12 +250,12 @@ Demo is available on [demo Print](https://demo.gbonnaire.fr/jExcel/plugin.print.
 # Get started
 Header on page
 ```HTML
-<script src="https://jspreadsheet.com/v7/jspreadsheet.js"></script>
-<script src="https://jspreadsheet.com/v7/jsuites.js"></script>
-<link rel="stylesheet" href="https://jspreadsheet.com/v7/jsuites.css" type="text/css" />
-<link rel="stylesheet" href="https://jspreadsheet.com/v7/jspreadsheet.css" type="text/css" />
+<script src="https://jsuites.net/v4/jsuites.js"></script>
+<script src="http://www.jspreadsheet.com/v9/jspreadsheet.js"></script>
+<link rel="stylesheet" href="https://jsuites.net/v4/jsuites.css" type="text/css" />
+<link rel="stylesheet" href="http://www.jspreadsheet.com/v9/jspreadsheet.css" type="text/css" />
 
-<script src="/path/to/jexcel.print.js"></script>
+<script src="/path/to/jss.print.js"></script>
 ```
 
 Initialize plugin on JSpreadsheet
@@ -264,7 +264,7 @@ jspreadsheet(document.getElementById('spreadsheet'), {
 	...
 	plugins: [
       ...
-      { name:'print', plugin:jexcel_print},
+      { name:'print', plugin:jss_print},
       ...  
     ],
     ...
@@ -273,10 +273,10 @@ jspreadsheet(document.getElementById('spreadsheet'), {
 ## Example
 Header on page
 ```HTML
-<script src="https://jspreadsheet.com/v7/jspreadsheet.js"></script>
-<script src="https://jspreadsheet.com/v7/jsuites.js"></script>
-<link rel="stylesheet" href="https://jspreadsheet.com/v7/jsuites.css" type="text/css" />
-<link rel="stylesheet" href="https://jspreadsheet.com/v7/jspreadsheet.css" type="text/css" />
+<script src="https://jsuites.net/v4/jsuites.js"></script>
+<script src="http://www.jspreadsheet.com/v9/jspreadsheet.js"></script>
+<link rel="stylesheet" href="https://jsuites.net/v4/jsuites.css" type="text/css" />
+<link rel="stylesheet" href="http://www.jspreadsheet.com/v9/jspreadsheet.css" type="text/css" />
 
 <script src="/path/to/jexcel.print.js"></script>
 ```
@@ -287,7 +287,7 @@ jspreadsheet(document.getElementById('spreadsheet'), {
 	...
 	plugins: [
       ...
-   		 { name:'print', plugin:jexcel_print, options:{title:"test print", index:false, style:function(obj) { return obj.plugins.conditionalstyle.getCSS(); }} }, // For apply style of plugin conditional style
+   		 { name:'print', plugin:jss_print, options:{title:"test print", index:false, style:function(obj) { return obj.plugins.conditionalstyle.getCSS(); }} }, // For apply style of plugin conditional style
       ...  
     ],
     ...
