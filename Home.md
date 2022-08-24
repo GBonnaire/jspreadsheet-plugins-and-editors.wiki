@@ -19,7 +19,6 @@ jSpreadsheet, a lightweight Vanilla JavaScript plugin, can help you create excep
 - [Open File](https://github.com/GBonnaire/jspreadsheet-plugins-and-editors/wiki/Premium-plugin-:-Open-file)
 - [PivotTable](https://github.com/GBonnaire/jspreadsheet-plugins-and-editors/wiki/Premium-plugin-:-Pivot-Table)
 - [Print](https://github.com/GBonnaire/jspreadsheet-plugins-and-editors/wiki/Premium-plugin-:-Print)
-- [Private Cloud](https://repo.gbonnaire.fr/product/jexcel-plugin-privatecloud) - *coming soon*
 - [Search Advanced](https://github.com/GBonnaire/jspreadsheet-plugins-and-editors/wiki/Premium-plugin-:-Search-Advanced) - *coming soon*
 - [Statistics Formula](https://repo.gbonnaire.fr/product/jexcel-formula-statistics) - *coming soon*
 - [Summary](https://github.com/GBonnaire/jspreadsheet-plugins-and-editors/wiki/Premium-plugin-:-Summary)
