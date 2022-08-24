@@ -11,7 +11,8 @@ Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.openfile.php
 
 # Dependencies
 
-- [JSpreadsheet Pro v7](https://www.jspreadsheet.net/v7) 
+- for v1.x [JSpreadsheet Pro v7](https://www.jspreadsheet.net/v7) 
+- for v2.x [JSpreadsheet Pro v8](https://www.jspreadsheet.net/v8) 
 
 
 # Options of plugin
