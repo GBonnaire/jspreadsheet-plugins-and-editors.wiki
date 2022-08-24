@@ -5,13 +5,13 @@
 You can buy this plugin on [Repo plugin conditionalStyle](https://repo.gbonnaire.fr/product/jexcel-plugin-conditionalstyle)
 Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.conditionnalstyle.php)
 
-## For JSpreadsheet v8:
-Plugin available on [Repo plugin conditionalStyle for JSSv8](https://repo.gbonnaire.fr/product/jss-plugin-conditionalstyle)
+## For JSpreadsheet v8 and v9:
+Plugin available on [Repo plugin conditionalStyle for JSS v8+](https://repo.gbonnaire.fr/product/jss-plugin-conditionalstyle)
 
 # Dependencies
 
-- for v7 [JSpreadsheet Pro v7](https://www.jspreadsheet.com/v7) 
-- for v8 [JSpreadsheet Pro v8](https://www.jspreadsheet.com/v8) 
+- for v1.x [JSpreadsheet Pro v7](https://www.jspreadsheet.com/v7) 
+- for v2.x [JSpreadsheet Pro v8](https://www.jspreadsheet.com/v8) or [JSpreadsheet Pro v9](https://www.jspreadsheet.com/v9) 
 
 # Options of plugin
 
