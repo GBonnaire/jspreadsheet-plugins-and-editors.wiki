@@ -3,6 +3,8 @@
 Add button for open context menu on mobile, and allow select range of cell
 Add in context menu, a new item for edit cell
 
+Deprecated on JSS v8+
+
 # Dependencies
 
 - [JSpreadsheet Pro v7](https://www.jexcel.net/v7) 
