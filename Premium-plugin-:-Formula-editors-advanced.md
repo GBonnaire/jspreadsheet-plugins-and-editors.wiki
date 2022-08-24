@@ -4,9 +4,9 @@
 You can buy this plugin on [Repo plugin formula](https://repo.gbonnaire.fr/product/jexcel-plugin-formula)
 Demo is available on [demo formula](https://demo.gbonnaire.fr/jExcel/plugin.formula.php)
 
-## For JSpreadsheet v8:
+## For JSpreadsheet v8 or v9:
 You can buy this plugin on [Repo plugin formula](https://repo.gbonnaire.fr/product/jss-plugin-formula)
-Demo coming soon
+Demo is available on [demo formula](https://demo.gbonnaire.fr/jss/plugin.formula.php)
 
 # Features
 
@@ -22,8 +22,8 @@ Demo coming soon
 
 # Dependencies
 
-- for v7 [JSpreadsheet Pro v7](https://www.jspreadsheet.com/v7) 
-- for v8 [JSpreadsheet Pro v8](https://www.jspreadsheet.com/v8) and [Formula-Pro](https://jspreadsheet.com/products/formulas)
+- for v1.x [JSpreadsheet Pro v7](https://www.jspreadsheet.com/v7) 
+- for v2.x [JSpreadsheet Pro v8](https://www.jspreadsheet.com/v8) of [JSpreadsheet Pro v9](https://www.jspreadsheet.com/v9) and [Formula-Pro](https://jspreadsheet.com/products/formulas)
 
 # Options of plugin
 <table>
