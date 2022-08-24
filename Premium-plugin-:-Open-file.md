@@ -1,6 +1,6 @@
-# JExcel Plugin : openFile
+# JSpreadsheet Plugin : openFile
 
-You can buy this plugin on [Repo plugin openFile](https://repo.gbonnaire.fr/product/jexcel-plugin-openfile)
+You can buy this plugin on [Repo plugin openFile](https://repo.gbonnaire.fr/product/jss-plugin-openfile)
 Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.openfile.php)
 
 
@@ -108,7 +108,7 @@ Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.openfile.php
 		<tr>
 			<td><code>open() → Void</code></td>
 			<td>open modal for choose file on local</td>
-			<td><code>jexcel.current.plugins.formula.hide();</code></td>
+			<td><code>jspreadsheet.current.plugins.formula.hide();</code></td>
 		</tr>
 	</tbody>
 </table>
@@ -137,17 +137,18 @@ Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.openfile.php
 # Get started
 Header on page
 ```HTML
-<script src="https://jexcel.net/v7/jexcel.js"></script>
-<script src="https://jexcel.net/v7/jsuites.js"></script>
-<link rel="stylesheet" href="https://jexcel.net/v7/jsuites.css" type="text/css" />
-<link rel="stylesheet" href="https://jexcel.net/v7/jexcel.css" type="text/css" />
+<script src="https://jsuites.net/v4/jsuites.js"></script>
+<link rel="stylesheet" href="https://jsuites.net/v4/jsuites.css" type="text/css" />
 
-<script src="/path/to/jexcel.openFile.js"></script>
+<script src="https://jspreadsheet.com/v8/jspreadsheet.js"></script>
+<link rel="stylesheet" href="https://jspreadsheet.com/v8/jspreadsheet.css" type="text/css" />
+
+<script src="/path/to/jspreadsheet.openFile.js"></script>
 ```
 
-Initialize plugin on JExcel
+Initialize plugin on JSpreadsheet
 ```JavaScript
-jexcel(document.getElementById('spreadsheet'), {
+jspreadsheet(document.getElementById('spreadsheet'), {
 	...
 	plugins: [
       ...
