@@ -111,11 +111,11 @@ Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.tooltip.php)
 ## Helpers
 
 For help to set type, you can use helper
-For tooltip type info : <code>jspreadsheet.helpers.tooltipType.info</code>
-For tooltip type success : <code>jspreadsheet.helpers.tooltipType.success</code>
-For tooltip type warning : <code>jspreadsheet.helpers.tooltipType.warning</code>
-For tooltip type error : <code>jspreadsheet.helpers.tooltipType.error</code>
-For tooltip type comment : <code>jspreadsheet.helpers.tooltipType.comment</code>
+* For tooltip type info : <code>jspreadsheet.helpers.tooltipType.info</code>
+* For tooltip type success : <code>jspreadsheet.helpers.tooltipType.success</code>
+* For tooltip type warning : <code>jspreadsheet.helpers.tooltipType.warning</code>
+* For tooltip type error : <code>jspreadsheet.helpers.tooltipType.error</code>
+* For tooltip type comment : <code>jspreadsheet.helpers.tooltipType.comment</code>
 
 ### Get started
 
