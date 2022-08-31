@@ -39,6 +39,12 @@ Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.tooltip.php)
 			<td><code>boolean</code></td>
 			<td><code>false</code></td>
 		</tr>
+		<tr>
+			<td><code>fixedValue</code></td>
+			<td>Fixe length value in tooltip</td>
+			<td><code>boolean</code></td>
+			<td><code>true</code></td>
+		</tr>
 	</tbody>
 </table>
 
@@ -124,8 +130,8 @@ Header on page
 <script src="https://jsuites.net/v4/jsuites.js"></script>
 <link rel="stylesheet" href="https://jsuites.net/v4/jsuites.css" type="text/css" />
 
-<script src="https://jspreadsheet.com/v8/jspreadsheet.js"></script>
-<link rel="stylesheet" href="https://jspreadsheet.com/v8/jspreadsheet.css" type="text/css" />
+<script src="https://jspreadsheet.com/v9/jspreadsheet.js"></script>
+<link rel="stylesheet" href="https://jspreadsheet.com/v9/jspreadsheet.css" type="text/css" />
 
 <script src="/path/to/jss.tooltip.js"></script>
 <link rel="stylesheet" href="/path/to/jss.tooltip.css" type="text/css" />
