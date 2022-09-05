@@ -1,11 +1,12 @@
-# JExcel Plugin : Pivot Table
+# JSpreadsheet Plugin : Pivot Table
 
-You can buy this plugin on [Repo plugin pivotTable](https://repo.gbonnaire.fr/product/jexcel-plugin-pivottable)
-Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.pivottable.php)
+You can buy this plugin on [Repo plugin pivotTable](https://repo.gbonnaire.fr/product/jss-plugin-pivottable)
+Demo is available on [demo](https://demo.gbonnaire.fr/jss/plugin.pivottable.php)
 
 # Dependencies
 
 - [JSpreadsheet Pro v7](https://www.jspreadsheet.com/v7) 
+- or [JSpreadsheet Pro v8+](https://www.jspreadsheet.com/) 
 
 
 # Options of plugin
@@ -58,8 +59,14 @@ Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.pivottable.p
 		</tr>
 		<tr>
 			<td><code>plugins</code></td>
-			<td>Plugins for instance JExcel of pivot</td>
+			<td>Plugins for instance Jspreadsheet of pivot (deprecated on v8+)</td>
 			<td><code>Array|null</code></td>
+			<td><code>null</code></td>
+		</tr>
+                <tr>
+			<td><code>roleForPivot</code></td>
+			<td>Add role to sheet generate for pivot</td>
+			<td><code>Array|stirng|null</code></td>
 			<td><code>null</code></td>
 		</tr>
 		<tr>
@@ -114,6 +121,7 @@ Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.pivottable.p
 </table>
 
 ## For translation
+You can use jSuites translate to make translation
 <table>
 	<thead>
 		<tr>
@@ -166,7 +174,7 @@ Demo is available on [demo](https://demo.gbonnaire.fr/jExcel/plugin.pivottable.p
 			<td><code>jspreadsheet.current.plugins.pivotTable.setData([[1,2,3],[4,5,6]]);</code></td>
 		</tr>
 		<tr>
-			<td><code>updatePivot() -> Void</code></td>
+			<td><code>updatePivot(worksheet) -> Void</code></td>
 			<td>refresh pivot from data</td>
 			<td><code>jspreadsheet.current.plugins.pivotTable.updatePivot();</code></td>
 		</tr>
@@ -191,7 +199,7 @@ jspreadsheet(document.getElementById('spreadsheet'), {
 	...
 	plugins: [
       ...
-     { name:'pivot', plugin:jexcel_pivotTable, options:{
+     { name:'pivot', plugin:jss_pivotTable, options:{
                 rows: ["A", "B", "C"], 
                 columns: ["E", "F", "G"], 
                 values: "H", 
@@ -199,7 +207,7 @@ jspreadsheet(document.getElementById('spreadsheet'), {
                 filters: {"C": ["New York", "London"]},
                 slicers: ["C", "E", "F", "G"],
                 rowsSortBy: [2,1],
-                colsSortBy: function(RowA, RowB) {
+                colsSortBy: function(Worksheet, RowA, RowB) {
                   var a_value_col2 = RowA[2];
                   var b_value_col2 = RowB[2];
                   if(RowA[0] == RowB[0]) {
@@ -218,7 +226,7 @@ jspreadsheet(document.getElementById('spreadsheet'), {
                       return RowA[0]>RowB[0] ? 1:-1;
                   }
                 },
-                slicersSortBy: function(a, b, indexSlicer) {
+                slicersSortBy: function(Worksheet, a, b, indexSlicer) {
                     if(a==b) {
                         return 0;
                     }
