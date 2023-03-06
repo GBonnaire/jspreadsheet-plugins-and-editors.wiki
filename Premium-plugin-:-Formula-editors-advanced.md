@@ -281,4 +281,4 @@ jspreadsheet(document.getElementById('spreadsheet'), {
 
 # Copyright and license
 
-Copyright [GBonnaire.fr](https://www.gbonnaire.fr) and Code released under the commercial License. This plugin requiere license of [Repo.gbonnaire.fr](https://repo.gbonnaire.fr)
+Copyright [GBonnaire.fr](https://www.gbonnaire.fr) and Code released under the commercial License. This plugin required license of [Repo.gbonnaire.fr](https://repo.gbonnaire.fr)
