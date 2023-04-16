@@ -19,6 +19,7 @@ Demo is available on [demo formula](https://demo.gbonnaire.fr/jss/plugin.formula
 - Support custom formula + documentation
 - Support multi formula autocomplete + Documentation (helper)
 - Change editor of cell with formula (highlighted) + Documentation
+- Create an alias of formulas
 
 # Dependencies
 
@@ -65,6 +66,12 @@ Demo is available on [demo formula](https://demo.gbonnaire.fr/jss/plugin.formula
 			<td>Search if text is in formula (not only start by) </td>
 			<td><code>Boolean</code></td>
 			<td><code>false</code></td>
+		</tr>
+		<tr>
+			<td><code>aliasFormulas</code></td>
+			<td>Create automatically an alias of formula with documentation attached (@Since 2.3.0)<br>Example : <code> {"SI" : "SUMIF" }</code></td>
+			<td><code>Object ( property key = new function, property value = function source)</code></td>
+			<td><code>{}</code></td>
 		</tr>
 		<tr>
 			<td><code>allowFormulaOnTypes</code></td>
