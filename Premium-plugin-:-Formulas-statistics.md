@@ -197,7 +197,6 @@ Lambda: Optional, Default: 0.25, must be within the range of [0, 0.5]</code></td
   </tr>
   <tr>
    <code>Range: Range of cells (A1:A3)</code></td>
-<td>
     <td>MEDIAN(Range)</td>
 <td><code>Range: Range of cells (A1:A3)</code></td>
     <td>Measures of central tendency: Retrieves the median of a dataset.</td>
@@ -614,7 +613,7 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      MANNWHITNEYU.ZSCORE(firstColumn: Range, secondColumn: Range,
+      MANNWUTEST.ZSCORE(firstColumn: Range, secondColumn: Range,
       [scaleOfFirstColumn='nominal'], [scaleOfSecondColumn='metric'],
       [epsilon=0.00001], [spougeConstant=40])
     </td>
@@ -639,7 +638,7 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
       null hypotheses.
     </td>
     <td>
-      =MANNWHITNEYU.ZSCORE(["MALE", "FEMALE", "MALE", "FEMALE", "FEMALE",
+      =MANNWUTEST.ZSCORE(["MALE", "FEMALE", "MALE", "FEMALE", "FEMALE",
       "MALE", "FEMALE", "FEMALE", "FEMALE", "MALE"],[2150, 1800, 2300, 1600,
       1700, 2000, 1850, 2200, 1750, 2050],ZSCORE)
     </td>
@@ -647,7 +646,7 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      MANNWHITNEYU.P1TAILED(firstColumn: Range, secondColumn: Range,
+      MANNWUTEST.P1TAILED(firstColumn: Range, secondColumn: Range,
       [scaleOfFirstColumn='nominal'], [scaleOfSecondColumn='metric'],
       [epsilon=0.00001], [spougeConstant=40])
     </td>
@@ -672,7 +671,7 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
       null hypotheses.
     </td>
     <td>
-      =MANNWHITNEYU.P1TAILED(["MALE", "FEMALE", "MALE", "FEMALE", "FEMALE",
+      =MANNWUTEST.P1TAILED(["MALE", "FEMALE", "MALE", "FEMALE", "FEMALE",
       "MALE", "FEMALE", "FEMALE", "FEMALE", "MALE"],[2150, 1800, 2300, 1600,
       1700, 2000, 1850, 2200, 1750, 2050],ZSCORE)
     </td>
@@ -680,7 +679,7 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      MANNWHITNEYU.P2TAILED(firstColumn: Range, secondColumn: Range,
+      MANNWUTEST.P2TAILED(firstColumn: Range, secondColumn: Range,
       [scaleOfFirstColumn='nominal'], [scaleOfSecondColumn='metric'],
       [epsilon=0.00001], [spougeConstant=40])
     </td>
@@ -705,7 +704,7 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
       null hypotheses.
     </td>
     <td>
-      =MANNWHITNEYU.P2TAILED(["MALE", "FEMALE", "MALE", "FEMALE", "FEMALE",
+      =MANNWUTEST.P2TAILED(["MALE", "FEMALE", "MALE", "FEMALE", "FEMALE",
       "MALE", "FEMALE", "FEMALE", "FEMALE", "MALE"],[2150, 1800, 2300, 1600,
       1700, 2000, 1850, 2200, 1750, 2050],ZSCORE)
     </td>
