@@ -146,18 +146,18 @@ jspreadsheet(document.getElementById('spreadsheet'), {
     <td>4.69230…</td>
   </tr>
   <tr>
-    <td>CUBICMEAN(Range)</td>
+    <td>MEAN.CUBIC(Range)</td>
     <td>
      <code>Range: Range of cells (A1:A3)</code></td>
 <td>
       Measures of central tendency: Computes the cubic mean of the values in a
       dataset.
     </td>
-    <td>=CUBICMEAN(1, 3, 7, 4, 12, 4, 4, 7, 3, 6, 7, 1, 2)</td>
+    <td>=MEAN.CUBIC(1, 3, 7, 4, 12, 4, 4, 7, 3, 6, 7, 1, 2)</td>
     <td>6.28600…</td>
   </tr>
   <tr>
-    <td>GASTWIRTHCOHENMEAN(Range, [alpha=0.25], [lambda=0.25])</td>
+    <td>MEAN.GASTWIRTHCOHEN(Range, [alpha=0.25], [lambda=0.25])</td>
     <td>
      <code>Range: Range of cells (A1:A3)
 Alpha: Optional, Default: 0.25, must be within the range of [0, 0.5]
@@ -169,11 +169,11 @@ Lambda: Optional, Default: 0.25, must be within the range of [0, 0.5]</code></td
       by data is not ordinal or of higher order or if alpha or lambda are
       outside of the range of [0, 0.5], it will return an error.
     </td>
-    <td>=GASTWIRTHCOHENMEAN([1, 3, 7, 4, 12, 4, 6, 7, 1, 2], 0.3, 0.1)</td>
+    <td>=MEAN.GASTWIRTHCOHEN([1, 3, 7, 4, 12, 4, 6, 7, 1, 2], 0.3, 0.1)</td>
     <td>4.1000…</td>
   </tr>
   <tr>
-    <td>GEOMETRICMEAN(Range)</td>
+    <td>MEAN.GEOMETRIC(Range)</td>
     <td>
      <code>Range: Range of cells (A1:A3)</code></td>
 <td>
@@ -181,18 +181,18 @@ Lambda: Optional, Default: 0.25, must be within the range of [0, 0.5]</code></td
       a dataset. If any non-positive values are supplied, this method will
       return undefined.
     </td>
-    <td>=GEOMETRICMEAN(1, 3, 7, 4, 12, 4, 4, 7, 3, 6, 7, 1, 2)</td>
+    <td>=MEAN.GEOMETRIC(1, 3, 7, 4, 12, 4, 4, 7, 3, 6, 7, 1, 2)</td>
     <td>3.74447…</td>
   </tr>
   <tr>
-    <td>HARMONICMEAN(Range)</td>
+    <td>MEAN.HARMONIC(Range)</td>
     <td>
      <code>Range: Range of cells (A1:A3)</code></td>
 <td>
       Measures of central tendency: Computes the harmonic mean of the values in
       a dataset.
     </td>
-    <td>=HARMONICMEAN(1, 3, 7, 4, 12, 4, 4, 7, 3, 6, 7, 1, 2)</td>
+    <td>=MEAN.HARMONIC(1, 3, 7, 4, 12, 4, 4, 7, 3, 6, 7, 1, 2)</td>
     <td>2.82901…</td>
   </tr>
   <tr>
@@ -229,7 +229,7 @@ Lambda: Optional, Default: 0.25, must be within the range of [0, 0.5]</code></td
     <td>[4, 7]</td>
   </tr>
   <tr>
-    <td>ROOTMEANSQUARE(Range)</td>
+    <td>RMS(Range)</td>
     <td>
      <code>Range: Range of cells (A1:A3)</code></td>
 <td>
@@ -237,11 +237,11 @@ Lambda: Optional, Default: 0.25, must be within the range of [0, 0.5]</code></td
       in a dataset. If the scale of measure of the column given by data is not
       interval or of higher order, it will return an error.
     </td>
-    <td>=ROOTMEANSQUARE(1, 3, 7, 4, 12, 4, 4, 7, 3, 6, 7, 1, 2)</td>
+    <td>=RMS(1, 3, 7, 4, 12, 4, 4, 7, 3, 6, 7, 1, 2)</td>
     <td>5.54006…</td>
   </tr>
   <tr>
-    <td>WINSORISEDMEAN(Range, percentage)</td>
+    <td>MEAN.WINSORISED(Range, percentage)</td>
     <td>
      <code>Range: Range of cells (A1:A3)
 Percentage: must be in range [0, 0.5]</code></td>
@@ -258,7 +258,7 @@ Percentage: must be in range [0, 0.5]</code></td>
       scale of measure of the column given by data is not interval or of higher
       order, it will return an error
     </td>
-    <td>=WINSORISEDMEAN([1, 3, 7, 4, 12, 4, 4, 7, 3, 6, 7, 1, 2], 0.33)</td>
+    <td>=MEAN.WINSORISED([1, 3, 7, 4, 12, 4, 4, 7, 3, 6, 7, 1, 2], 0.33)</td>
     <td>4.38461…</td>
   </tr>
   <tr>
@@ -319,7 +319,7 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      BARNARDSTEST.PONETAILED(firstColumn: Range, secondColumn: Range,
+      BARNARDSTEST.P1TAILED(firstColumn: Range, secondColumn: Range,
       [epsilon=0.00001], [spougeConstant=40])
     </td>
     <td>
@@ -341,13 +341,13 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
       parameter nuisance for which this significance is largest.
     </td>
     <td>
-      =BARNARDSTEST.PONETAILED(["female","female","female","female","female","female","female","female","male","male","male","male","male","male","male","male","male"],["yes","yes","no","no","no","no","no","no","yes","yes","yes","yes","yes","yes","yes","no","no"])
+      =BARNARDSTEST.P1TAILED(["female","female","female","female","female","female","female","female","male","male","male","male","male","male","male","male","male"],["yes","yes","no","no","no","no","no","no","yes","yes","yes","yes","yes","yes","yes","no","no"])
     </td>
     <td>0.02452…</td>
   </tr>
   <tr>
     <td>
-      BARNARDSTEST.PTWOTAILED(firstColumn: Range, secondColumn: Range,
+      BARNARDSTEST.P2TAILED(firstColumn: Range, secondColumn: Range,
       [epsilon=0.00001], [spougeConstant=40])
     </td>
     <td>
@@ -369,7 +369,7 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
       parameter nuisance for which this significance is largest.
     </td>
     <td>
-      =BARNARDSTEST.PTWOTAILED(["female","female","female","female","female","female","female","female","male","male","male","male","male","male","male","male","male"],["yes","yes","no","no","no","no","no","no","yes","yes","yes","yes","yes","yes","yes","no","no"])
+      =BARNARDSTEST.P2TAILED(["female","female","female","female","female","female","female","female","male","male","male","male","male","male","male","male","male"],["yes","yes","no","no","no","no","no","no","yes","yes","yes","yes","yes","yes","yes","no","no"])
     </td>
     <td>0.04904…</td>
   </tr>
@@ -515,7 +515,7 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      CHISQUAREDTEST.PEARSONCHISQUARED(firstColumn: Range, secondColumn: Range,
+      CHITEST.PCHISQUARED(firstColumn: Range, secondColumn: Range,
       [scaleOfFirstColumn='nominal'], [scaleOfSecondColumn='nominal'],
       [epsilon=0.00001], [spougeConstant=40])
     </td>
@@ -534,12 +534,12 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
       observations in the given data can be made if the null hypothesis that
       both variables are independent from another holds true.
     </td>
-    <td>=CHISQUAREDTEST.PEARSONCHISQUARED(A1:A6,B1:B6)</td>
+    <td>=CHITEST.PCHISQUARED(A1:A6,B1:B6)</td>
     <td>0.04146…</td>
   </tr>
   <tr>
     <td>
-      CHISQUAREDTEST.DEGREESOFFREEDOM(firstColumn: Range, secondColumn: Range,
+      CHITEST.DF(firstColumn: Range, secondColumn: Range,
       [scaleOfFirstColumn='nominal'], [scaleOfSecondColumn='nominal'],
       [epsilon=0.00001], [spougeConstant=40])
     </td>
@@ -558,12 +558,12 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
       observations in the given data can be made if the null hypothesis that
       both variables are independent from another holds true.
     </td>
-    <td>=CHISQUAREDTEST.DEGREESOFFREEDOM(A1:A6,B1:B6)</td>
+    <td>=CHITEST.DF(A1:A6,B1:B6)</td>
     <td>-1.91880…</td>
   </tr>
   <tr>
     <td>
-      CHISQUAREDTEST.SIGNIFICANCE(firstColumn: Range, secondColumn: Range,
+      CHITEST.SIGNIFICANCE(firstColumn: Range, secondColumn: Range,
       [scaleOfFirstColumn='nominal'], [scaleOfSecondColumn='nominal'],
       [epsilon=0.00001], [spougeConstant=40])
     </td>
@@ -582,7 +582,7 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
       observations in the given data can be made if the null hypothesis that
       both variables are independent from another holds true.
     </td>
-    <td>=CHISQUAREDTEST.SIGNIFICANCE(A1:A6,B1:B6)</td>
+    <td>=CHITEST.SIGNIFICANCE(A1:A6,B1:B6)</td>
     <td>0.02749…</td>
   </tr>
   <tr>
@@ -647,7 +647,7 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      MANNWHITNEYU.PONETAILED(firstColumn: Range, secondColumn: Range,
+      MANNWHITNEYU.P1TAILED(firstColumn: Range, secondColumn: Range,
       [scaleOfFirstColumn='nominal'], [scaleOfSecondColumn='metric'],
       [epsilon=0.00001], [spougeConstant=40])
     </td>
@@ -672,7 +672,7 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
       null hypotheses.
     </td>
     <td>
-      =MANNWHITNEYU.PONETAILED(["MALE", "FEMALE", "MALE", "FEMALE", "FEMALE",
+      =MANNWHITNEYU.P1TAILED(["MALE", "FEMALE", "MALE", "FEMALE", "FEMALE",
       "MALE", "FEMALE", "FEMALE", "FEMALE", "MALE"],[2150, 1800, 2300, 1600,
       1700, 2000, 1850, 2200, 1750, 2050],ZSCORE)
     </td>
@@ -680,7 +680,7 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      MANNWHITNEYU.PTWOTAILED(firstColumn: Range, secondColumn: Range,
+      MANNWHITNEYU.P2TAILED(firstColumn: Range, secondColumn: Range,
       [scaleOfFirstColumn='nominal'], [scaleOfSecondColumn='metric'],
       [epsilon=0.00001], [spougeConstant=40])
     </td>
@@ -705,7 +705,7 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
       null hypotheses.
     </td>
     <td>
-      =MANNWHITNEYU.PTWOTAILED(["MALE", "FEMALE", "MALE", "FEMALE", "FEMALE",
+      =MANNWHITNEYU.P2TAILED(["MALE", "FEMALE", "MALE", "FEMALE", "FEMALE",
       "MALE", "FEMALE", "FEMALE", "FEMALE", "MALE"],[2150, 1800, 2300, 1600,
       1700, 2000, 1850, 2200, 1750, 2050],ZSCORE)
     </td>
@@ -898,7 +898,7 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      STUDENTSTTESTONESAMPLE.TSTATISTIC(Range, nullHypothesisMean,
+      TTEST.ONESAMPLE.T(Range, nullHypothesisMean,
       [scale='metric'], [epsilon=0.00001], [spougeConstant=40])
     </td>
     <td>
@@ -918,14 +918,14 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
       null hypothesis of equal arithmetic means is to hold true.
     </td>
     <td>
-      =STUDENTSTTESTONESAMPLE.TSTATISTIC([185, 201, 193, 184, 180, 176, 193,
+      =TTEST.ONESAMPLE.T([185, 201, 193, 184, 180, 176, 193,
       182, 197, 204], 200)
     </td>
     <td>0.00655…</td>
   </tr>
   <tr>
     <td>
-      STUDENTSTTESTONESAMPLE.DEGREESOFFREEDOM(Range, nullHypothesisMean,
+      TTEST.ONESAMPLE.DF(Range, nullHypothesisMean,
       [scale='metric'], [epsilon=0.00001], [spougeConstant=40])
     </td>
     <td>
@@ -945,14 +945,14 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
       null hypothesis of equal arithmetic means is to hold true.
     </td>
     <td>
-      =STUDENTSTTESTONESAMPLE.DEGREESOFFREEDOM([185, 201, 193, 184, 180, 176,
+      =TTEST.ONESAMPLE.DF([185, 201, 193, 184, 180, 176,
       193, 182, 197, 204], 200)
     </td>
     <td>3.79663…</td>
   </tr>
   <tr>
     <td>
-      STUDENTSTTESTONESAMPLE.PONESIDED(Range, nullHypothesisMean,
+      TTEST.ONESAMPLE.P1SIDED(Range, nullHypothesisMean,
       [scale='metric'], [epsilon=0.00001], [spougeConstant=40])
     </td>
     <td>
@@ -972,14 +972,14 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
       null hypothesis of equal arithmetic means is to hold true.
     </td>
     <td>
-      =STUDENTSTTESTONESAMPLE.PONESIDED([185, 201, 193, 184, 180, 176, 193, 182,
+      =TTEST.ONESAMPLE.P1SIDED([185, 201, 193, 184, 180, 176, 193, 182,
       197, 204], 200)
     </td>
     <td>9</td>
   </tr>
   <tr>
     <td>
-      STUDENTSTTESTONESAMPLE.PTWOSIDED(Range, nullHypothesisMean,
+      TTEST.ONESAMPLE.P2SIDED(Range, nullHypothesisMean,
       [scale='metric'], [epsilon=0.00001], [spougeConstant=40])
     </td>
     <td>
@@ -999,14 +999,14 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
       null hypothesis of equal arithmetic means is to hold true.
     </td>
     <td>
-      =STUDENTSTTESTONESAMPLE.PTWOSIDED([185, 201, 193, 184, 180, 176, 193, 182,
+      =TTEST.ONESAMPLE.P2SIDED([185, 201, 193, 184, 180, 176, 193, 182,
       197, 204], 200)
     </td>
     <td>0</td>
   </tr>
   <tr>
     <td>
-      STUDENTSTTESTTWOSAMPLES.TSTATISTIC(firstColumn: Range, secondColumn:
+      TTEST.TWOSAMPLES.T(firstColumn: Range, secondColumn:
       Range, [nullHypothesisDifference=0], [dependent=false],
       [scaleOfFirstColumn='metric'], [scaleOfSecondColumn='metric'],
       [epsilon=0.00001], [spougeConstant=40])
@@ -1039,14 +1039,14 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
       amount will also be returned.
     </td>
     <td>
-      =STUDENTSTTESTTWOSAMPLES.TSTATISTIC([204, 212, 199, 209, 191, 190, 223,
+      =TTEST.TWOSAMPLES.T([204, 212, 199, 209, 191, 190, 223,
       185, 206, 212],[189, 199, 191, 182, 176, 180, 220, 182, 194, 216],0,TRUE)
     </td>
     <td>0.00211…</td>
   </tr>
   <tr>
     <td>
-      STUDENTSTTESTTWOSAMPLES.DEGREESOFFREEDOM(firstColumn: Range, secondColumn:
+      TTEST.TWOSAMPLES.DF(firstColumn: Range, secondColumn:
       Range, [nullHypothesisDifference=0], [dependent=false],
       [scaleOfFirstColumn='metric'], [scaleOfSecondColumn='metric'],
       [epsilon=0.00001], [spougeConstant=40])
@@ -1079,7 +1079,7 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
       amount will also be returned.
     </td>
     <td>
-      =STUDENTSTTESTTWOSAMPLES.DEGREESOFFREEDOM([204, 212, 199, 209, 191, 190,
+      =TTEST.TWOSAMPLES.DF([204, 212, 199, 209, 191, 190,
       223, 185, 206, 212],[189, 199, 191, 182, 176, 180, 220, 182, 194,
       216],0,TRUE)
     </td>
@@ -1087,7 +1087,7 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      STUDENTSTTESTTWOSAMPLES.MISSINGS(firstColumn: Range, secondColumn: Range,
+      TTEST.TWOSAMPLES.MISSINGS(firstColumn: Range, secondColumn: Range,
       [nullHypothesisDifference=0], [dependent=false],
       [scaleOfFirstColumn='metric'], [scaleOfSecondColumn='metric'],
       [epsilon=0.00001], [spougeConstant=40])
@@ -1120,14 +1120,14 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
       amount will also be returned.
     </td>
     <td>
-      =STUDENTSTTESTTWOSAMPLES.MISSINGS([204, 212, 199, 209, 191, 190, 223, 185,
+      =TTEST.TWOSAMPLES.MISSINGS([204, 212, 199, 209, 191, 190, 223, 185,
       206, 212],[189, 199, 191, 182, 176, 180, 220, 182, 194, 216],0,TRUE)
     </td>
     <td>8</td>
   </tr>
   <tr>
     <td>
-      STUDENTSTTESTTWOSAMPLES.PONESIDED(firstColumn: Range, secondColumn: Range,
+      TTEST.TWOSAMPLES.P1SIDED(firstColumn: Range, secondColumn: Range,
       [nullHypothesisDifference=0], [dependent=false], [scaleOfFirstColumn],
       [scaleOfSecondColumn], [epsilon=0.00001], [spougeConstant=40])
     </td>
@@ -1159,14 +1159,14 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
       amount will also be returned.
     </td>
     <td>
-      =STUDENTSTTESTTWOSAMPLES.PONESIDED([204, 212, 199, 209, 191, 190, 223,
+      =TTEST.TWOSAMPLES.P1SIDED([204, 212, 199, 209, 191, 190, 223,
       185, 206, 212],[189, 199, 191, 182, 176, 180, 220, 182, 194, 216],0,TRUE)
     </td>
     <td>0.10557…</td>
   </tr>
   <tr>
     <td>
-      STUDENTSTTESTTWOSAMPLES.PTWOSIDED(firstColumn: Range, secondColumn: Range,
+      TTEST.TWOSAMPLES.P2SIDED(firstColumn: Range, secondColumn: Range,
       [nullHypothesisDifference=0], [dependent=false],
       [scaleOfFirstColumn='metric'], [scaleOfSecondColumn='metric'],
       [epsilon=0.00001], [spougeConstant=40])
@@ -1199,7 +1199,7 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
       amount will also be returned.
     </td>
     <td>
-      =STUDENTSTTESTTWOSAMPLES.PTWOSIDED([204, 212, 199, 209, 191, 190, 223,
+      =TTEST.TWOSAMPLES.P2SIDED([204, 212, 199, 209, 191, 190, 223,
       185, 206, 212],[189, 199, 191, 182, 176, 180, 220, 182, 194, 216],0,TRUE)
     </td>
     <td></td>
