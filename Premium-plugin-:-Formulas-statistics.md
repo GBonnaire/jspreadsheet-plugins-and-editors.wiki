@@ -135,14 +135,14 @@ jspreadsheet(document.getElementById('spreadsheet'), {
     <td>Result of Example</td>
   </tr>
   <tr>
-    <td>ARITHMETICMEAN(Range)</td>
+    <td>MEAN.ARITMETIC(Range)</td>
     <td>
       <code>Range: Range of cells (A1:A3)</code></td>
 <td>
       Measures of central tendency: Computes the arithmetic mean of the values
       in a dataset.
     </td>
-    <td>=ARITHMETICMEAN(1, 3, 7, 4, 12, 4, 4, 7, 3, 6, 7, 1, 2)</td>
+    <td>=MEAN.ARITMETIC(1, 3, 7, 4, 12, 4, 4, 7, 3, 6, 7, 1, 2)</td>
     <td>4.69230…</td>
   </tr>
   <tr>
