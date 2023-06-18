@@ -24,7 +24,7 @@ add formulas based on jStat(javascript) :
 * MANNWHITNEYU (ZSCORE, PONETAILED, PTWOTAILED)
 * SIGNTEST (PMORE, PATLEAST)
 * STUDENTSTTESTONESAMPLE (TSTATISTIC, DEGREESOFFREEDOM, PONESIDED, PTWOSIDED)
-* STUDENTSTTESTTWOSAMPLES (TSTATISTIC, DEGREESOFFREEDOM, MISSINGS, PONESIDED, PTWOSIDED)
+* STUDENTSTTESTTWOSAMPLES (TSTATISTIC, DEGREESOFFREEDOM, PONESIDED, PTWOSIDED)
 * ANOVA (FSCORE, FTEST)
 
 # Dependencies
@@ -1005,201 +1005,82 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      TTEST.TWOSAMPLES.T(firstColumn: Range, secondColumn:
-      Range, [nullHypothesisDifference=0], [dependent=false],
-      [scaleOfFirstColumn='metric'], [scaleOfSecondColumn='metric'],
-      [epsilon=0.00001], [spougeConstant=40])
+      TTEST.TWOSAMPLES.T(firstColumn: Range, secondColumn: Range)
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
 secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-nullHypothesisDifference: Optional, Default: 0, Number
-Dependant: Optional, Default false, Boolean
-scaleOfFirstColumn: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-scaleOfSecondColumn: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+</code></td>
 <td>
       Return tStatistic value of studentsTTestTwoSamples<br>
 	  Statistical tests - parametric: Computes
       Student’s two sample t-test for the values of two variables given by
-      firstColumn and secondColumn. It examines if the arithmetic means of these
-      samples are equal to each other or, in general, that their difference is
-      equal to nullHypothesisDifference (default is 0). This test distinguishes
-      between dependent and independent samples as controlled by dependent. A
-      dependent sample is characterised by repeated measures (e.g. samples on
-      the same subjects before and after a an intervention) or when two samples
-      have been paired (e.g. cases and controls in a study). This method returns
-      the associated t-statistic, the degrees of freedom and both one- and
-      two-sided probabilities that the given observation can be made if the null
-      hypothesis of equal arithmetic means/a given difference
-      nullHypothesisDifference of their arithmetic means is to hold true. If
-      dependent is set to true, missing values will be discarded and their
-      amount will also be returned.
+      firstColumn and secondColumn.
     </td>
     <td>
       =TTEST.TWOSAMPLES.T([204, 212, 199, 209, 191, 190, 223,
-      185, 206, 212],[189, 199, 191, 182, 176, 180, 220, 182, 194, 216],0,TRUE)
+      185, 206, 212],[189, 199, 191, 182, 176, 180, 220, 182, 194, 216])
     </td>
     <td>0.00211…</td>
   </tr>
   <tr>
     <td>
-      TTEST.TWOSAMPLES.DF(firstColumn: Range, secondColumn:
-      Range, [nullHypothesisDifference=0], [dependent=false],
-      [scaleOfFirstColumn='metric'], [scaleOfSecondColumn='metric'],
-      [epsilon=0.00001], [spougeConstant=40])
+      TTEST.TWOSAMPLES.DF(firstColumn: Range, secondColumn: Range)
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
 secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-nullHypothesisDifference: Optional, Default: 0, Number
-Dependant: Optional, Default false, Boolean
-scaleOfFirstColumn: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-scaleOfSecondColumn: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+</code></td>
 <td>
       Return degreesOfFreedom value of studentsTTestTwoSamples<br>
 	  Statistical tests - parametric: Computes
       Student’s two sample t-test for the values of two variables given by
-      firstColumn and secondColumn. It examines if the arithmetic means of these
-      samples are equal to each other or, in general, that their difference is
-      equal to nullHypothesisDifference (default is 0). This test distinguishes
-      between dependent and independent samples as controlled by dependent. A
-      dependent sample is characterised by repeated measures (e.g. samples on
-      the same subjects before and after a an intervention) or when two samples
-      have been paired (e.g. cases and controls in a study). This method returns
-      the associated t-statistic, the degrees of freedom and both one- and
-      two-sided probabilities that the given observation can be made if the null
-      hypothesis of equal arithmetic means/a given difference
-      nullHypothesisDifference of their arithmetic means is to hold true. If
-      dependent is set to true, missing values will be discarded and their
-      amount will also be returned.
+      firstColumn and secondColumn.
     </td>
     <td>
       =TTEST.TWOSAMPLES.DF([204, 212, 199, 209, 191, 190,
       223, 185, 206, 212],[189, 199, 191, 182, 176, 180, 220, 182, 194,
-      216],0,TRUE)
+      216])
     </td>
     <td>0.00423…</td>
   </tr>
   <tr>
     <td>
-      TTEST.TWOSAMPLES.MISSINGS(firstColumn: Range, secondColumn: Range,
-      [nullHypothesisDifference=0], [dependent=false],
-      [scaleOfFirstColumn='metric'], [scaleOfSecondColumn='metric'],
-      [epsilon=0.00001], [spougeConstant=40])
+      TTEST.TWOSAMPLES.P1SIDED(firstColumn: Range, secondColumn: Range)
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
 secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-nullHypothesisDifference: Optional, Default: 0, Number
-Dependant: Optional, Default false, Boolean
-scaleOfFirstColumn: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-scaleOfSecondColumn: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
-<td>
-      Return missings value of studentsTTestTwoSamples<br>
-	  Statistical tests - parametric: Computes
-      Student’s two sample t-test for the values of two variables given by
-      firstColumn and secondColumn. It examines if the arithmetic means of these
-      samples are equal to each other or, in general, that their difference is
-      equal to nullHypothesisDifference (default is 0). This test distinguishes
-      between dependent and independent samples as controlled by dependent. A
-      dependent sample is characterised by repeated measures (e.g. samples on
-      the same subjects before and after a an intervention) or when two samples
-      have been paired (e.g. cases and controls in a study). This method returns
-      the associated t-statistic, the degrees of freedom and both one- and
-      two-sided probabilities that the given observation can be made if the null
-      hypothesis of equal arithmetic means/a given difference
-      nullHypothesisDifference of their arithmetic means is to hold true. If
-      dependent is set to true, missing values will be discarded and their
-      amount will also be returned.
-    </td>
-    <td>
-      =TTEST.TWOSAMPLES.MISSINGS([204, 212, 199, 209, 191, 190, 223, 185,
-      206, 212],[189, 199, 191, 182, 176, 180, 220, 182, 194, 216],0,TRUE)
-    </td>
-    <td>8</td>
-  </tr>
-  <tr>
-    <td>
-      TTEST.TWOSAMPLES.P1SIDED(firstColumn: Range, secondColumn: Range,
-      [nullHypothesisDifference=0], [dependent=false], [scaleOfFirstColumn],
-      [scaleOfSecondColumn], [epsilon=0.00001], [spougeConstant=40])
-    </td>
-    <td>
-     <code>firstColumn Range: Range of cells (A1:A3)
-secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-nullHypothesisDifference: Optional, Default: 0, Number
-Dependant: Optional, Default false, Boolean
-scaleOfFirstColumn: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-scaleOfSecondColumn: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+</code></td>
 <td>
       Return pOneSided value of studentsTTestTwoSamples<br>
 	  Statistical tests - parametric: Computes
       Student’s two sample t-test for the values of two variables given by
-      firstColumn and secondColumn. It examines if the arithmetic means of these
-      samples are equal to each other or, in general, that their difference is
-      equal to nullHypothesisDifference (default is 0). This test distinguishes
-      between dependent and independent samples as controlled by dependent. A
-      dependent sample is characterised by repeated measures (e.g. samples on
-      the same subjects before and after a an intervention) or when two samples
-      have been paired (e.g. cases and controls in a study). This method returns
-      the associated t-statistic, the degrees of freedom and both one- and
-      two-sided probabilities that the given observation can be made if the null
-      hypothesis of equal arithmetic means/a given difference
-      nullHypothesisDifference of their arithmetic means is to hold true. If
-      dependent is set to true, missing values will be discarded and their
-      amount will also be returned.
+      firstColumn and secondColumn. 
     </td>
     <td>
       =TTEST.TWOSAMPLES.P1SIDED([204, 212, 199, 209, 191, 190, 223,
-      185, 206, 212],[189, 199, 191, 182, 176, 180, 220, 182, 194, 216],0,TRUE)
+      185, 206, 212],[189, 199, 191, 182, 176, 180, 220, 182, 194, 216])
     </td>
     <td>0.10557…</td>
   </tr>
   <tr>
     <td>
-      TTEST.TWOSAMPLES.P2SIDED(firstColumn: Range, secondColumn: Range,
-      [nullHypothesisDifference=0], [dependent=false],
-      [scaleOfFirstColumn='metric'], [scaleOfSecondColumn='metric'],
-      [epsilon=0.00001], [spougeConstant=40])
+      TTEST.TWOSAMPLES.P2SIDED(firstColumn: Range, secondColumn: Range)
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
 secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-nullHypothesisDifference: Optional, Default: 0, Number
-Dependant: Optional, Default false, Boolean
-scaleOfFirstColumn: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-scaleOfSecondColumn: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+</code></td>
 <td>
       Return pTwoSided value of studentsTTestTwoSamples<br>
 	  Statistical tests - parametric: Computes
       Student’s two sample t-test for the values of two variables given by
-      firstColumn and secondColumn. It examines if the arithmetic means of these
-      samples are equal to each other or, in general, that their difference is
-      equal to nullHypothesisDifference (default is 0). This test distinguishes
-      between dependent and independent samples as controlled by dependent. A
-      dependent sample is characterised by repeated measures (e.g. samples on
-      the same subjects before and after a an intervention) or when two samples
-      have been paired (e.g. cases and controls in a study). This method returns
-      the associated t-statistic, the degrees of freedom and both one- and
-      two-sided probabilities that the given observation can be made if the null
-      hypothesis of equal arithmetic means/a given difference
-      nullHypothesisDifference of their arithmetic means is to hold true. If
-      dependent is set to true, missing values will be discarded and their
-      amount will also be returned.
+      firstColumn and secondColumn.
     </td>
     <td>
       =TTEST.TWOSAMPLES.P2SIDED([204, 212, 199, 209, 191, 190, 223,
-      185, 206, 212],[189, 199, 191, 182, 176, 180, 220, 182, 194, 216],0,TRUE)
+      185, 206, 212],[189, 199, 191, 182, 176, 180, 220, 182, 194, 216])
     </td>
     <td></td>
   </tr>
