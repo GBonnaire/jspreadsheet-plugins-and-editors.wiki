@@ -213,7 +213,29 @@ Important on <code>jspreadsheet.formulasDoc</code> object, define key property f
 		</tr>
                 <tr>
 			<td><code>link</code></td>
-			<td>Link for external documentation</td>
+			<td>
+                             Link for external documentation.
+<code>link</code> can to be : 
+
+* string : Url of page
+* object : 
+```JavaScript
+{
+  url: "UrlOfPage",
+  text: "Label of Button",
+  callback: function(documentation) {/* your action on click */}
+}
+```
+* function on load whom return void, juste change buttonElement properties: 
+```JavaScript
+function(buttonElement, documentation) {
+   // Exemple
+   buttonElement.href = "yourUrl";
+   buttonElement.addEventListener("click", (e) => {});
+   // ....
+}
+```
+</td>
 		</tr>
 	</tbody>
 </table>
