@@ -262,14 +262,11 @@ Percentage: must be in range [0, 0.5]</code></td>
   </tr>
   <tr>
     <td>
-      BARNARDSTEST.WALD(firstColumn: Range, secondColumn: Range,
-      [epsilon=0.00001], [spougeConstant=40])
+      BARNARDSTEST.WALD(firstColumn: Range, secondColumn: Range)
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
-secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn</code></td>
 <td>
       Return wald value of barnardsTest<br>
 	  Statistical tests - nonparametric: Computes
@@ -290,14 +287,11 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      BARNARDSTEST.NUISANCE(firstColumn: Range, secondColumn: Range,
-      [epsilon=0.00001], [spougeConstant=40])
+      BARNARDSTEST.NUISANCE(firstColumn: Range, secondColumn: Range)
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
-secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn</code></td>
 <td>
       Return nuisance value of barnardsTest<br>
 	  Statistical tests - nonparametric: Computes
@@ -318,14 +312,11 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      BARNARDSTEST.P1TAILED(firstColumn: Range, secondColumn: Range,
-      [epsilon=0.00001], [spougeConstant=40])
+      BARNARDSTEST.P1TAILED(firstColumn: Range, secondColumn: Range)
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
-secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn</code></td>
 <td>
       Return pOneTailed value of barnardsTest<br>
 	  Statistical tests - nonparametric: Computes
@@ -346,14 +337,11 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      BARNARDSTEST.P2TAILED(firstColumn: Range, secondColumn: Range,
-      [epsilon=0.00001], [spougeConstant=40])
+      BARNARDSTEST.P2TAILED(firstColumn: Range, secondColumn: Range)
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
-secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn</code></td>
 <td>
       Return pTwoTailed value of barnardsTest<br>
 	  Statistical tests - nonparametric: Computes
@@ -374,15 +362,12 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      BINOMIALTEST.PEXACTLY(Range, valueToTest, [alpha=0.5], [epsilon=0.00001],
-      [spougeConstant=40])
+      BINOMIALTEST.PEXACTLY(Range, valueToTest, [alpha=0.5])
     </td>
     <td>
      <code>Range: Range of cells (A1:A3)
 valueToTest: String
-Alpha: Optional, Default: 0.5
-epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+Alpha: Optional, Default: 0.5</code></td>
 <td>
       Return pExactly value of binomialTest<br>
 	  Statistical tests - nonparametric: Computes the
@@ -402,15 +387,12 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      BINOMIALTEST.PFEWER(Range, valueToTest, [alpha=0.5], [epsilon=0.00001],
-      [spougeConstant=40])
+      BINOMIALTEST.PFEWER(Range, valueToTest, [alpha=0.5])
     </td>
     <td>
      <code>Range: Range of cells (A1:A3)
 valueToTest: String
-Alpha: Optional, Default: 0.5
-epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+Alpha: Optional, Default: 0.5</code></td>
 <td>
       Return pFewer value of binomialTest<br>
 	  Statistical tests - nonparametric: Computes the
@@ -430,15 +412,12 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      BINOMIALTEST.PATMOST(Range, valueToTest, [alpha=0.5], [epsilon=0.00001],
-      [spougeConstant=40])
+      BINOMIALTEST.PATMOST(Range, valueToTest, [alpha=0.5])
     </td>
     <td>
      <code>Range: Range of cells (A1:A3)
 valueToTest: String
-Alpha: Optional, Default: 0.5
-epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+Alpha: Optional, Default: 0.5</code></td>
 <td>
       Return pAtMost value of binomialTest<br>
 	  Statistical tests - nonparametric: Computes the
@@ -458,15 +437,12 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      BINOMIALTEST.PMORE(Range, valueToTest, [alpha=0.5], [epsilon=0.00001],
-      [spougeConstant=40])
+      BINOMIALTEST.PMORE(Range, valueToTest, [alpha=0.5])
     </td>
     <td>
      <code>Range: Range of cells (A1:A3)
 valueToTest: String
-Alpha: Optional, Default: 0.5
-epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+Alpha: Optional, Default: 0.5</code></td>
 <td>
       Return pMore value of binomialTest<br>
 	  Statistical tests - nonparametric: Computes the
@@ -486,15 +462,12 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      BINOMIALTEST.PATLEAST(Range, valueToTest, [alpha=0.5], [epsilon=0.00001],
-      [spougeConstant=40])
+      BINOMIALTEST.PATLEAST(Range, valueToTest, [alpha=0.5])
     </td>
     <td>
      <code>Range: Range of cells (A1:A3)
       	valueToTest: String
-      	Alpha: Optional, Default: 0.5
-      	epsilon: Optional, Default: 0.00001, Cf Settings
-      	spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+      	Alpha: Optional, Default: 0.5</code></td>
 <td>
       Return pAtLeast value of binomialTest<br>
 	  Statistical tests - nonparametric: Computes the
@@ -514,17 +487,11 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      CHITEST.PCHISQUARED(firstColumn: Range, secondColumn: Range,
-      [scaleOfFirstColumn='nominal'], [scaleOfSecondColumn='nominal'],
-      [epsilon=0.00001], [spougeConstant=40])
+      CHITEST.PCHISQUARED(firstColumn: Range, secondColumn: Range)
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
-secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-scaleOfFirstColumn: Optional, Default: nominal, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-scaleOfSecondColumn: Optional, Default: nominal, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn</code></td>
 <td>
       Return PearsonChiSquared value of chiSquaredTest<br>
 	  Statistical tests - nonparametric: Computes the
@@ -538,17 +505,11 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      CHITEST.DF(firstColumn: Range, secondColumn: Range,
-      [scaleOfFirstColumn='nominal'], [scaleOfSecondColumn='nominal'],
-      [epsilon=0.00001], [spougeConstant=40])
+      CHITEST.DF(firstColumn: Range, secondColumn: Range)
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
-secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-scaleOfFirstColumn: Optional, Default: nominal, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-scaleOfSecondColumn: Optional, Default: nominal, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn</code></td>
 <td>
       Return degreesOfFreedom value of chiSquaredTest<br>
 	  Statistical tests - nonparametric: Computes the
@@ -562,17 +523,11 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      CHITEST.SIGNIFICANCE(firstColumn: Range, secondColumn: Range,
-      [scaleOfFirstColumn='nominal'], [scaleOfSecondColumn='nominal'],
-      [epsilon=0.00001], [spougeConstant=40])
+      CHITEST.SIGNIFICANCE(firstColumn: Range, secondColumn: Range)
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
-secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-scaleOfFirstColumn: Optional, Default: nominal, cale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-scaleOfSecondColumn: Optional, Default: nominal, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn</code></td>
 <td>
       Return significance value of chiSquaredTest<br>
 	  Statistical tests - nonparametric: Computes the
@@ -586,14 +541,11 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      FISHERSEXACTTEST(firstColumn: Range, secondColumn: Range,
-      [epsilon=0.00001], [spougeConstant=40])
+      FISHERSEXACTTEST(firstColumn: Range, secondColumn: Range)
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
-secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn</code></td>
 <td>
       Statistical tests - nonparametric: Computes
       Barnard’s exact test for two nominal, dichotomous (i.e. no more than two
@@ -613,17 +565,11 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      MANNWUTEST.ZSCORE(firstColumn: Range, secondColumn: Range,
-      [scaleOfFirstColumn='nominal'], [scaleOfSecondColumn='metric'],
-      [epsilon=0.00001], [spougeConstant=40])
+      MANNWUTEST.ZSCORE(firstColumn: Range, secondColumn: Range)
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
-secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-scaleOfFirstColumn: Optional, Default: nominal, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-scaleOfSecondColumn: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn</code></td>
 <td>
       Return zScore value of mannWhitneyU<br>
 	  Statistical tests - nonparametric: Performs the
@@ -640,23 +586,17 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
     <td>
       =MANNWUTEST.ZSCORE(["MALE", "FEMALE", "MALE", "FEMALE", "FEMALE",
       "MALE", "FEMALE", "FEMALE", "FEMALE", "MALE"],[2150, 1800, 2300, 1600,
-      1700, 2000, 1850, 2200, 1750, 2050],ZSCORE)
+      1700, 2000, 1850, 2200, 1750, 2050])
     </td>
     <td>2</td>
   </tr>
   <tr>
     <td>
-      MANNWUTEST.P1TAILED(firstColumn: Range, secondColumn: Range,
-      [scaleOfFirstColumn='nominal'], [scaleOfSecondColumn='metric'],
-      [epsilon=0.00001], [spougeConstant=40])
+      MANNWUTEST.P1TAILED(firstColumn: Range, secondColumn: Range)
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
-secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-scaleOfFirstColumn: Optional, Default: nominal, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-scaleOfSecondColumn: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn</code></td>
 <td>
       Return pOneTailed value of mannWhitneyU<br>
 	  Statistical tests - nonparametric: Performs the
@@ -673,23 +613,17 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
     <td>
       =MANNWUTEST.P1TAILED(["MALE", "FEMALE", "MALE", "FEMALE", "FEMALE",
       "MALE", "FEMALE", "FEMALE", "FEMALE", "MALE"],[2150, 1800, 2300, 1600,
-      1700, 2000, 1850, 2200, 1750, 2050],ZSCORE)
+      1700, 2000, 1850, 2200, 1750, 2050])
     </td>
     <td>0.04394…</td>
   </tr>
   <tr>
     <td>
-      MANNWUTEST.P2TAILED(firstColumn: Range, secondColumn: Range,
-      [scaleOfFirstColumn='nominal'], [scaleOfSecondColumn='metric'],
-      [epsilon=0.00001], [spougeConstant=40])
+      MANNWUTEST.P2TAILED(firstColumn: Range, secondColumn: Range)
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
-secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-scaleOfFirstColumn: Optional, Default: nominal, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-scaleOfSecondColumn: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn</code></td>
 <td>
       Return pTwoTailed value of mannWhitneyU<br>
 	  Statistical tests - nonparametric: Performs the
@@ -706,23 +640,17 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
     <td>
       =MANNWUTEST.P2TAILED(["MALE", "FEMALE", "MALE", "FEMALE", "FEMALE",
       "MALE", "FEMALE", "FEMALE", "FEMALE", "MALE"],[2150, 1800, 2300, 1600,
-      1700, 2000, 1850, 2200, 1750, 2050],ZSCORE)
+      1700, 2000, 1850, 2200, 1750, 2050])
     </td>
     <td>0.01074…</td>
   </tr>
   <tr>
     <td>
-      SIGNTEST.POSITIVES(firstColumn: Range, secondColumn: Range,
-      [scaleOfFirstColumn='metric'], [scaleOfSecondColumn='metric'],
-      [epsilon=0.00001], [spougeConstant=40])
+      SIGNTEST.POSITIVES(firstColumn: Range, secondColumn: Range)
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
-secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-scaleOfFirstColumn: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-scaleOfSecondColumn: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn</code></td>
 <td>
       Return positives value of signTest<br>
 	  Statistical tests - nonparametric: Computes the sign
@@ -743,17 +671,11 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      SIGNTEST.PEXACTLY(firstColumn: Range, secondColumn: Range,
-      [scaleOfFirstColumn='metric'], [scaleOfSecondColumn='metric'],
-      [epsilon=0.00001], [spougeConstant=40])
+      SIGNTEST.PEXACTLY(firstColumn: Range, secondColumn: Range)
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
-secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-scaleOfFirstColumn: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-scaleOfSecondColumn: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn</code></td>
 <td>
       Return pExactly value of signTest<br>
 	  Statistical tests - nonparametric: Computes the sign
@@ -774,17 +696,11 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      SIGNTEST.PFEWER(firstColumn: Range, secondColumn: Range,
-      [scaleOfFirstColumn='metric'], [scaleOfSecondColumn='metric'],
-      [epsilon=0.00001], [spougeConstant=40])
+      SIGNTEST.PFEWER(firstColumn: Range, secondColumn: Range)
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
-secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-scaleOfFirstColumn: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-scaleOfSecondColumn: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn</code></td>
 <td>
       Return pFewer value of signTest<br>
 	  Statistical tests - nonparametric: Computes the sign
@@ -805,17 +721,11 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      SIGNTEST.PATMOST(firstColumn: Range, secondColumn: Range,
-      [scaleOfFirstColumn='metric'], [scaleOfSecondColumn='metric'],
-      [epsilon=0.00001], [spougeConstant=40])
+      SIGNTEST.PATMOST(firstColumn: Range, secondColumn: Range)
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
-secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-scaleOfFirstColumn: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-scaleOfSecondColumn: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn</code></td>
 <td>
       Return pAtMost value of signTest<br>
 	  Statistical tests - nonparametric: Computes the sign
@@ -836,17 +746,11 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      SIGNTEST.PMORE(firstColumn: Range, secondColumn: Range,
-      [scaleOfFirstColumn='metric'], [scaleOfSecondColumn='metric'],
-      [epsilon=0.00001], [spougeConstant=40])
+      SIGNTEST.PMORE(firstColumn: Range, secondColumn: Range)
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
-secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-scaleOfFirstColumn: Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-scaleOfSecondColumn: Optional, Default: metric, Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn</code></td>
 <td>
       Return pMore value of signTest<br>
 	  Statistical tests - nonparametric: Computes the sign test for two variables
@@ -866,17 +770,11 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      SIGNTEST.PATLEAST(firstColumn: Range, secondColumn: Range,
-      [scaleOfFirstColumn='metric'], [scaleOfSecondColumn='metric'],
-      [epsilon=0.00001], [spougeConstant=40])
+      SIGNTEST.PATLEAST(firstColumn: Range, secondColumn: Range)
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
-secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-scaleOfFirstColumn: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-scaleOfSecondColumn: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn</code></td>
 <td>
       Return pAtLeast value of signTest<br>
 	  Statistical tests - nonparametric: Computes the sign
@@ -897,15 +795,11 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      TTEST.ONESAMPLE.T(Range, nullHypothesisMean,
-      [scale='metric'], [epsilon=0.00001], [spougeConstant=40])
+      TTEST.ONESAMPLE.T(Range, nullHypothesisMean)
     </td>
     <td>
      <code>Range: Range of cells (A1:A3)
-nullHypothesisMean: number
-scale: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+nullHypothesisMean: number</code></td>
 <td>
       Return tStatistic value of studentsTTestOneSample<br>
 	  Statistical tests - parametric: Computes
@@ -924,15 +818,11 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      TTEST.ONESAMPLE.DF(Range, nullHypothesisMean,
-      [scale='metric'], [epsilon=0.00001], [spougeConstant=40])
+      TTEST.ONESAMPLE.DF(Range, nullHypothesisMean)
     </td>
     <td>
      <code>Range: Range of cells (A1:A3)
-nullHypothesisMean: number
-scale: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+nullHypothesisMean: number</code></td>
 <td>
       Return degreesOfFreedom value of studentsTTestOneSample<br>
 	  Statistical tests - parametric: Computes
@@ -951,15 +841,11 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      TTEST.ONESAMPLE.P1SIDED(Range, nullHypothesisMean,
-      [scale='metric'], [epsilon=0.00001], [spougeConstant=40])
+      TTEST.ONESAMPLE.P1SIDED(Range, nullHypothesisMean)
     </td>
     <td>
      <code>Range: Range of cells (A1:A3)
-nullHypothesisMean: number
-scale: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+nullHypothesisMean: number</code></td>
 <td>
       Return pOneSided value of studentsTTestOneSample<br>
 	  Statistical tests - parametric: Computes
@@ -978,15 +864,11 @@ spougeConstant: Optional, Default: 40, Cf Settings</code></td>
   </tr>
   <tr>
     <td>
-      TTEST.ONESAMPLE.P2SIDED(Range, nullHypothesisMean,
-      [scale='metric'], [epsilon=0.00001], [spougeConstant=40])
+      TTEST.ONESAMPLE.P2SIDED(Range, nullHypothesisMean)
     </td>
     <td>
 <code>Range: Range of cells (A1:A3)
-nullHypothesisMean: number
-scale: Optional, Default: metric, Scale values available : nominal, ordinal, interval, metric, Cf Setting Scale
-Epsilon: Optional, Default: 0.00001, Cf Settings
-spougeConstant: Optional, Default: 40, Cf Settings</code></td>
+nullHypothesisMean: number</code></td>
 <td>
       Return pTwoSided value of studentsTTestOneSample<br>
 	  Statistical tests - parametric: Computes
@@ -1106,33 +988,6 @@ secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
   </tr>
 </table>
 
-
-
-
-### Scale options :
-* SCALE.NOMINAL()
-* SCALE.ORDINAL()
-* SCALE.INTERVAL()
-* SCALE.METRIC()
-
-### [Scales of measure](https://thisancog.github.io/statistics.js/index.html#scalesofmeasure)
-
-Statistical variables are usually distinguished by there scale of measure. A scale of measure describes the nature of the data assigned to a variable and thus permits (and forbids) how the variable can be manipulated and treated by statistical methods. It is highly encouraged to declare the scale of measure for each variable, as statistics.js will prevent any methods that are not valid for a given variable based on its scale of measurement. ([see above](https://thisancog.github.io/statistics.js/index.html#enteringdata) on how to define a variable’s scale of measure). [More info on level of measurement](https://en.wikipedia.org/wiki/Level_of_measurement)
-
-According to Stanley Smith Stevens’ typology, scales of measure can be ordered by their level of sophisticiation where a given scale inherits all the valid methods from its precursor and adds new features:
-`nominal scale`: This scale allows for classification only. The possible values are all distinct and mutually exclusive, can not be ordered or quantified. Therefore, values allow only for equality, not for comparison, can not be summed, substracted, multiplied or divided. The [mode](https://thisancog.github.io/statistics.js/inc/measures.html#median) – the most common value – can be computed. A nominal variable that has only two values is also called dichotomous. Examples: gender, nationality, genre.
-`ordinal scale`: This scale introduces order in the form of ranks but does not account for the amount of difference between two given values. Values can be compared and sorted, but not summed, substracted, multiplied or divided. The [median](https://thisancog.github.io/statistics.js/inc/measures.html#median) – the middle rank – can be computed. Some dichotomous variables can be on the ordinal scale if there is a sense of order, such as "guilty"/ "not guilty". Non-dichotomous examples include the Likert scale for measuring the level of agreement ("disagree", "somewhat disagree", "neutral", "somewhat agree", "agree") or school grades (where technically the difference between two values is not defined but often the [arithmetic mean](https://thisancog.github.io/statistics.js/inc/measures.html#arithmeticmean) is calculated anyway).
-`interval scale`: This scale extends the ordinal scale by defining the amount of difference between two given values, e.g. the base metric upon which the space of all valid values is constructed. It introduces addition and subtraction, but does not allow for multiplication nor division as it lacks a meaningful, natural zero. For example, on the Celsius temperature scale, it is not meaningful to say that 30°C is twice as hot as 15°C. On the interval scale, the [arithmetic mean](https://thisancog.github.io/statistics.js/inc/measures.html#arithmeticmean) and the [standard deviation](https://thisancog.github.io/statistics.js/inc/measures.html#standarddeviation) can be determined. Examples: temperature on the Celsius scale (0°C is an arbitrary zero, whereas 0°K is a natural zero), percentage, location in space.
-`metric scale`: This scale extends the interval scale by defining a meaningful zero and therefore permits multiplication and division. The [geometric](https://thisancog.github.io/statistics.js/inc/measures.html#geometricmean) and the [harmonic mean](https://thisancog.github.io/statistics.js/inc/measures.html#harmonicmean) are introduced on this scale. Examples: mass, length, concentration of a chemical compound.
-
-### [Settings](https://thisancog.github.io/statistics.js/index.html#settings)
-
-There are several settings you can adjust in order to change the behaviour of the library. You can pass one or several of them as an object upon initialisation.
-`epsilon` (default: 0.00001): The calculation of some statistical methods would progress forever, however for computational means a stopping variable epsilon is introduced. It’s value is used as the boundary until where a iterative method will be executed. Generally, smaller values give more precision and result in longer computation times.
-excludeColumns (default: ["ID", "id"]): Accepts an array of strings that are names of the columns to ignore when assigning a scale of measure.
-`spougeConstant` (default: 40): Defines the constant a in Spouge’s approximation of the [gamma function](https://thisancog.github.io/statistics.js/inc/algebra.html#gamma).
-
-More information about arguments in formula : https://thisancog.github.io/statistics.js
 # Copyright and license
 
 Copyright [GBonnaire.fr](https://www.gbonnaire.fr) and Code released under the commercial License. This plugin required license of [Repo.gbonnaire.fr](https://repo.gbonnaire.fr)
