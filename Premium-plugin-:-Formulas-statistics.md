@@ -240,10 +240,10 @@ Lambda: Optional, Default: 0.25, must be within the range of [0, 0.5]</code></td
     <td>5.54006…</td>
   </tr>
   <tr>
-    <td>MEAN.WINSORISED(Range, percentage)</td>
+    <td>MEAN.WINSORISED(Range, [percentage=0.2])</td>
     <td>
      <code>Range: Range of cells (A1:A3)
-Percentage: must be in range [0, 0.5]</code></td>
+Optional: Percentage: must be in range [0, 0.5], Default 0.2</code></td>
 <td>
       Measures of central tendency: Computes the Winsorised (truncated) mean of
       the values in a dataset. Note, that for every truncated value of the
@@ -887,11 +887,12 @@ nullHypothesisMean: number</code></td>
   </tr>
   <tr>
     <td>
-      TTEST.TWOSAMPLES.T(firstColumn: Range, secondColumn: Range)
+      TTEST.TWOSAMPLES.T(firstColumn: Range, secondColumn: Range[, pairedValue: Boolean = FALSE])
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
 secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
+pairedValue(Optional): calculation with paired value default false 
 </code></td>
 <td>
       Return tStatistic value of studentsTTestTwoSamples<br>
@@ -907,11 +908,12 @@ secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
   </tr>
   <tr>
     <td>
-      TTEST.TWOSAMPLES.DF(firstColumn: Range, secondColumn: Range)
+      TTEST.TWOSAMPLES.DF(firstColumn: Range, secondColumn: Range[, pairedValue: Boolean = FALSE])
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
 secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
+pairedValue(Optional): calculation with paired value default false 
 </code></td>
 <td>
       Return degreesOfFreedom value of studentsTTestTwoSamples<br>
@@ -928,11 +930,12 @@ secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
   </tr>
   <tr>
     <td>
-      TTEST.TWOSAMPLES.P1SIDED(firstColumn: Range, secondColumn: Range)
+      TTEST.TWOSAMPLES.P1SIDED(firstColumn: Range, secondColumn: Range[, pairedValue: Boolean = FALSE])
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
 secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
+pairedValue(Optional): calculation with paired value default false 
 </code></td>
 <td>
       Return pOneSided value of studentsTTestTwoSamples<br>
@@ -948,11 +951,12 @@ secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
   </tr>
   <tr>
     <td>
-      TTEST.TWOSAMPLES.P2SIDED(firstColumn: Range, secondColumn: Range)
+      TTEST.TWOSAMPLES.P2SIDED(firstColumn: Range, secondColumn: Range[, pairedValue: Boolean = FALSE])
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
 secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
+pairedValue(Optional): calculation with paired value default false 
 </code></td>
 <td>
       Return pTwoSided value of studentsTTestTwoSamples<br>
