@@ -887,12 +887,12 @@ nullHypothesisMean: number</code></td>
   </tr>
   <tr>
     <td>
-      TTEST.TWOSAMPLES.T(firstColumn: Range, secondColumn: Range[, pairedValue: Boolean = FALSE])
+      TTEST.TWOSAMPLES.T(firstColumn: Range, secondColumn: Range[, pairedSamples: Boolean = FALSE])
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
 secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-pairedValue(Optional): calculation with paired value default false 
+pairedSamples(Optional): calculation with dependant values, default false 
 </code></td>
 <td>
       Return tStatistic value of studentsTTestTwoSamples<br>
@@ -908,12 +908,12 @@ pairedValue(Optional): calculation with paired value default false
   </tr>
   <tr>
     <td>
-      TTEST.TWOSAMPLES.DF(firstColumn: Range, secondColumn: Range[, pairedValue: Boolean = FALSE])
+      TTEST.TWOSAMPLES.DF(firstColumn: Range, secondColumn: Range[, pairedSamples: Boolean = FALSE])
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
 secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-pairedValue(Optional): calculation with paired value default false 
+pairedSamples(Optional): calculation with dependant values, default false 
 </code></td>
 <td>
       Return degreesOfFreedom value of studentsTTestTwoSamples<br>
@@ -930,12 +930,12 @@ pairedValue(Optional): calculation with paired value default false
   </tr>
   <tr>
     <td>
-      TTEST.TWOSAMPLES.P1SIDED(firstColumn: Range, secondColumn: Range[, pairedValue: Boolean = FALSE])
+      TTEST.TWOSAMPLES.P1SIDED(firstColumn: Range, secondColumn: Range[, pairedSamples: Boolean = FALSE])
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
 secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-pairedValue(Optional): calculation with paired value default false 
+pairedSamples(Optional): calculation with dependant values, default false 
 </code></td>
 <td>
       Return pOneSided value of studentsTTestTwoSamples<br>
@@ -951,12 +951,12 @@ pairedValue(Optional): calculation with paired value default false
   </tr>
   <tr>
     <td>
-      TTEST.TWOSAMPLES.P2SIDED(firstColumn: Range, secondColumn: Range[, pairedValue: Boolean = FALSE])
+      TTEST.TWOSAMPLES.P2SIDED(firstColumn: Range, secondColumn: Range[, pairedSamples: Boolean = FALSE])
     </td>
     <td>
      <code>firstColumn Range: Range of cells (A1:A3)
 secondColumn Range: Range of cells (B1:B3), Need same size of firstColumn
-pairedValue(Optional): calculation with paired value default false 
+pairedSamples(Optional): calculation with dependant values, default false 
 </code></td>
 <td>
       Return pTwoSided value of studentsTTestTwoSamples<br>
